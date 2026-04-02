@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesiones Fotográficas | Bodega 17 Bogotá</title>
+    <meta name="description" content="15 sets temáticos para sesiones fotográficas editoriales, comerciales y creativas en Bogotá. Desde ciclorama infinito hasta ambientaciones únicas. Bodega 17.">
+    <link rel="canonical" href="https://bodega17.com/sesiones.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+    :root {
+        --green:      #8cc63f;
+        --green-glow: rgba(140,198,63,.3);
+        --green-soft: rgba(140,198,63,.10);
+        --yellow:     #d4e157;
+        --black:      #090909;
+        --black2:     #0f0f0f;
+        --black3:     #181818;
+        --white:      #f0f0f0;
+        --gray:       #888888;
+        --gray-dark:  #444444;
+        --border:     #1e1e1e;
+        --fd: 'Bebas Neue', Impact, sans-serif;
+        --fb: 'Space Grotesk', system-ui, sans-serif;
+        --tr: all 0.3s cubic-bezier(.4,0,.2,1);
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { overflow-x:hidden; scroll-behavior:smooth; }
+    body { font-family:var(--fb); background:var(--black); color:var(--white); line-height:1.65; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+    img  { max-width:100%; height:auto; display:block; }
+    a    { text-decoration:none; color:inherit; transition:var(--tr); }
+    ul   { list-style:none; }
+    .container { max-width:1200px; margin:0 auto; padding:0 24px; }
+    .highlight  { color:var(--green); }
+
+    /* NAVBAR */
+    .navbar { position:fixed; top:0; left:0; width:100%; z-index:1000; padding:18px 0; transition:var(--tr); }
+    .navbar.scrolled { background:rgba(9,9,9,.97); backdrop-filter:blur(14px); padding:12px 0; border-bottom:1px solid var(--border); }
+    .nav-wrapper { display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-family:var(--fd); font-size:1.8rem; letter-spacing:.06em; text-transform:uppercase; }
+    .nav-back { display:inline-flex; align-items:center; gap:8px; font-size:.76rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(240,240,240,.65); transition:var(--tr); }
+    .nav-back:hover { color:var(--green); }
+    .btn-primary-nav { padding:9px 22px; background:var(--green); color:var(--black); font-family:var(--fd); font-size:1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid var(--green); transition:var(--tr); }
+    .btn-primary-nav:hover { background:var(--yellow); border-color:var(--yellow); }
+
+    /* HERO — editorial, centrado, foto de fondo principal */
+    .hero { height:100vh; min-height:640px; position:relative; display:flex; align-items:center; justify-content:center; overflow:hidden; text-align:center; }
+    .hero-bg {
+        position:absolute; inset:0;
+        background-image: url('https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=1600&q=85');
+        background-size:cover; background-position:center;
+        filter:brightness(.3) saturate(.55);
+        will-change:transform;
+    }
+    .hero-overlay { position:absolute; inset:0; background:linear-gradient(180deg, rgba(9,9,9,.3) 0%, rgba(9,9,9,.55) 50%, rgba(9,9,9,.95) 100%); }
+    .hero-content { position:relative; z-index:2; width:100%; padding:0 24px; }
+    .hero-breadcrumb { display:flex; align-items:center; justify-content:center; gap:10px; font-size:.7rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:rgba(240,240,240,.4); margin-bottom:20px; }
+    .hero-breadcrumb span { color:var(--green); }
+    .hero-breadcrumb i { font-size:.6rem; }
+    .hero-cat { display:inline-flex; align-items:center; gap:8px; padding:5px 14px; border:1px solid rgba(140,198,63,.4); font-size:.7rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--green); background:rgba(140,198,63,.08); margin-bottom:20px; }
+    .hero-title { font-family:var(--fd); font-size:clamp(3.5rem,10vw,9rem); font-weight:400; line-height:.88; letter-spacing:.02em; text-transform:uppercase; margin-bottom:24px; }
+    .hero-title em { display:block; -webkit-text-stroke:2px var(--green); color:transparent; font-style:normal; }
+    .hero-desc { font-size:1rem; color:rgba(240,240,240,.68); max-width:520px; margin:0 auto 36px; line-height:1.75; }
+    .hero-cta { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+    .btn-primary { display:inline-flex; align-items:center; gap:8px; padding:13px 34px; background:var(--green); color:var(--black); font-family:var(--fd); font-size:1.1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid var(--green); position:relative; overflow:hidden; cursor:pointer; transition:var(--tr); clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px)); }
+    .btn-primary::before { content:''; position:absolute; inset:0; background:var(--yellow); transform:translateX(-101%); transition:transform .35s ease; z-index:0; }
+    .btn-primary span, .btn-primary i { position:relative; z-index:1; }
+    .btn-primary:hover::before { transform:translateX(0); }
+    .btn-primary:hover { border-color:var(--yellow); }
+    .btn-secondary { display:inline-flex; align-items:center; gap:8px; padding:13px 34px; background:transparent; color:var(--white); font-family:var(--fd); font-size:1.1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid rgba(240,240,240,.25); cursor:pointer; transition:var(--tr); clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px)); }
+    .btn-secondary:hover { border-color:var(--green); color:var(--green); }
+
+    /* CONTEO DE SETS */
+    .sets-counter { background:var(--black2); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:40px 0; }
+    .counter-inner { display:flex; align-items:center; justify-content:center; gap:0; }
+    .counter-num { font-family:var(--fd); font-size:clamp(4rem,8vw,7rem); color:var(--green); line-height:1; letter-spacing:.02em; }
+    .counter-text { padding-left:28px; border-left:3px solid var(--green); margin-left:28px; }
+    .counter-text strong { display:block; font-family:var(--fd); font-size:1.6rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:4px; }
+    .counter-text span { font-size:.8rem; color:var(--gray); text-transform:uppercase; letter-spacing:.12em; font-weight:600; }
+
+    /* SETS GRID — masonry visual */
+    .sets-section { padding:110px 0; background:var(--black); }
+    .section-header { text-align:center; margin-bottom:60px; }
+    .eyebrow { display:block; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--green); margin-bottom:12px; }
+    .section-title { font-family:var(--fd); font-size:clamp(2.4rem,5vw,4rem); font-weight:400; line-height:.95; letter-spacing:.04em; text-transform:uppercase; margin-bottom:16px; }
+    .section-subtitle { font-size:.76rem; color:var(--gray); text-transform:uppercase; letter-spacing:.18em; }
+
+    .sets-masonry {
+        display:grid;
+        grid-template-columns:repeat(12,1fr);
+        grid-auto-rows:200px;
+        gap:3px;
+        margin-top:56px;
+    }
+    .set-item { overflow:hidden; position:relative; cursor:pointer; }
+    .set-item img { width:100%; height:100%; object-fit:cover; filter:brightness(.7) saturate(.65); transition:transform .8s ease, filter .5s ease; }
+    .set-item:hover img { transform:scale(1.08); filter:brightness(1) saturate(1); }
+    .set-item-label {
+        position:absolute; bottom:0; left:0; right:0; padding:16px 18px;
+        background:linear-gradient(to top,rgba(9,9,9,.9),transparent);
+        transform:translateY(4px); transition:transform .3s ease; opacity:0;
+    }
+    .set-item:hover .set-item-label { transform:translateY(0); opacity:1; }
+    .set-item-label strong { display:block; font-family:var(--fd); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+    .set-item-label span { font-size:.72rem; color:var(--green); font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+    .set-item:hover { box-shadow:0 0 0 2px var(--green); }
+
+    /* Distribución del mosaico */
+    .si-1 { grid-column:span 5; grid-row:span 2; }
+    .si-2 { grid-column:span 4; grid-row:span 1; }
+    .si-3 { grid-column:span 3; grid-row:span 1; }
+    .si-4 { grid-column:span 3; grid-row:span 2; }
+    .si-5 { grid-column:span 4; grid-row:span 1; }
+    .si-6 { grid-column:span 5; grid-row:span 1; }
+    .si-7 { grid-column:span 4; grid-row:span 2; }
+    .si-8 { grid-column:span 3; grid-row:span 1; }
+    .si-9 { grid-column:span 5; grid-row:span 1; }
+
+    /* TARIFAS */
+    .tarifas-section { padding:110px 0; background:var(--black2); }
+    .tarifas-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; margin-top:60px; }
+    .tarifa-card { background:var(--black3); padding:40px 32px; border:1px solid var(--border); border-top:3px solid transparent; transition:var(--tr); position:relative; }
+    .tarifa-card:hover, .tarifa-card.featured { border-top-color:var(--green); }
+    .tarifa-card.featured { background:linear-gradient(160deg,var(--black3),rgba(140,198,63,.04)); }
+    .tarifa-badge { display:inline-flex; align-items:center; gap:6px; padding:4px 12px; margin-bottom:20px; background:rgba(140,198,63,.1); border:1px solid rgba(140,198,63,.25); font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--green); }
+    .featured .tarifa-badge { background:var(--green); color:var(--black); border-color:var(--green); }
+    .tarifa-nombre { font-family:var(--fd); font-size:2rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:6px; }
+    .tarifa-tiempo { font-size:.84rem; color:var(--green); font-weight:700; text-transform:uppercase; letter-spacing:.06em; margin-bottom:16px; }
+    .tarifa-desc { font-size:.86rem; color:var(--gray); line-height:1.65; margin-bottom:24px; padding-bottom:20px; border-bottom:1px solid var(--border); }
+    .tarifa-incluye { display:flex; flex-direction:column; gap:10px; margin-bottom:32px; }
+    .tarifa-incluye li { display:flex; align-items:flex-start; gap:10px; font-size:.84rem; color:var(--gray); }
+    .tarifa-incluye i { color:var(--green); font-size:.72rem; margin-top:4px; flex-shrink:0; }
+    .tarifa-cta { display:block; text-align:center; padding:12px; background:transparent; border:1px solid var(--border); font-family:var(--fd); font-size:1rem; letter-spacing:.1em; text-transform:uppercase; color:var(--white); transition:var(--tr); cursor:pointer; }
+    .tarifa-cta:hover { border-color:var(--green); color:var(--green); }
+    .featured .tarifa-cta { background:var(--green); color:var(--black); border-color:var(--green); }
+    .featured .tarifa-cta:hover { background:var(--yellow); border-color:var(--yellow); }
+
+    /* PARA QUIÉN */
+    .quien-section { padding:110px 0; background:var(--black); }
+    .quien-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; margin-top:60px; }
+    .quien-card { padding:36px 28px; background:var(--black2); border:1px solid var(--border); border-bottom:3px solid transparent; transition:var(--tr); }
+    .quien-card:hover { border-bottom-color:var(--green); }
+    .quien-card i { font-size:2rem; color:var(--green); margin-bottom:16px; display:block; }
+    .quien-card h3 { font-family:var(--fd); font-size:1.4rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:10px; }
+    .quien-card p { font-size:.86rem; color:var(--gray); line-height:1.65; margin-bottom:16px; }
+    .quien-card ul { display:flex; flex-direction:column; gap:7px; }
+    .quien-card ul li { font-size:.82rem; color:rgba(240,240,240,.55); padding-left:14px; position:relative; }
+    .quien-card ul li::before { content:'—'; position:absolute; left:0; color:var(--green); font-size:.7rem; }
+
+    /* INFO PRÁCTICA */
+    .info-section { padding:80px 0; background:var(--black2); border-top:1px solid var(--border); }
+    .info-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; }
+    .info-item { padding:28px 24px; background:var(--black3); border:1px solid var(--border); border-top:2px solid transparent; transition:var(--tr); }
+    .info-item:hover { border-top-color:var(--green); }
+    .info-item i { font-size:1.2rem; color:var(--green); margin-bottom:10px; display:block; }
+    .info-item strong { display:block; font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--white); margin-bottom:6px; }
+    .info-item p { font-size:.82rem; color:var(--gray); line-height:1.5; }
+
+    /* CTA FINAL */
+    .cta-section { padding:110px 0; background:var(--black); }
+    .cta-inner { text-align:center; padding:80px 40px; border:1px solid var(--border); border-top:3px solid var(--green); background:radial-gradient(ellipse at 50% 0%,rgba(140,198,63,.06) 0%,transparent 60%); position:relative; overflow:hidden; }
+    .cta-inner::after { content:'BODEGA17'; font-family:var(--fd); font-size:14rem; color:rgba(140,198,63,.03); position:absolute; bottom:-40px; left:50%; transform:translateX(-50%); white-space:nowrap; pointer-events:none; }
+    .cta-eyebrow { display:block; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+    .cta-title { font-family:var(--fd); font-size:clamp(2.8rem,6vw,5.5rem); font-weight:400; line-height:.92; text-transform:uppercase; margin-bottom:20px; }
+    .cta-sub { font-size:.9rem; color:var(--gray); margin-bottom:40px; max-width:480px; margin-left:auto; margin-right:auto; }
+    .cta-buttons { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; position:relative; z-index:1; }
+
+    /* FOOTER MINI */
+    .footer-mini { background:var(--black2); padding:28px 0; border-top:3px solid var(--green); }
+    .footer-mini-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+    .footer-logo { font-family:var(--fd); font-size:1.6rem; letter-spacing:.06em; text-transform:uppercase; }
+    .footer-links { display:flex; gap:24px; }
+    .footer-links a { font-size:.78rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray); transition:var(--tr); }
+    .footer-links a:hover { color:var(--green); }
+    .footer-copy { font-size:.76rem; color:var(--gray-dark); }
+
+    .wa-float { position:fixed; bottom:32px; right:32px; width:54px; height:54px; background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.7rem; box-shadow:0 4px 20px rgba(37,211,102,.45); z-index:999; animation:waPulse 2.4s ease-in-out infinite; transition:transform .2s ease; }
+    .wa-float:hover { transform:scale(1.1); }
+    @keyframes waPulse { 0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.45)} 50%{box-shadow:0 6px 30px rgba(37,211,102,.7)} }
+
+    .reveal { opacity:0; transform:translateY(36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .reveal-left { opacity:0; transform:translateX(-36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal-left.visible { opacity:1; transform:translateX(0); }
+    .reveal-right { opacity:0; transform:translateX(36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal-right.visible { opacity:1; transform:translateX(0); }
+
+    @media(max-width:960px) {
+        .sets-masonry { grid-template-columns:repeat(2,1fr); grid-auto-rows:220px; }
+        .si-1,.si-2,.si-3,.si-4,.si-5,.si-6,.si-7,.si-8,.si-9 { grid-column:span 1; grid-row:span 1; }
+        .tarifas-grid { grid-template-columns:1fr; gap:3px; }
+        .quien-grid { grid-template-columns:1fr 1fr; }
+        .info-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media(max-width:768px) {
+        .sets-masonry { grid-template-columns:1fr; }
+        .quien-grid { grid-template-columns:1fr; }
+        .info-grid { grid-template-columns:1fr; }
+        .hero-cta { flex-direction:column; align-items:center; }
+        .cta-inner { padding:52px 24px; }
+        .footer-mini-inner { flex-direction:column; text-align:center; }
+    }
+    </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">BODEGA<span class="highlight">17</span></a>
+            <a href="index.html" class="nav-back"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+            <a href="#contacto" class="btn-primary-nav">Reservar set</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <div class="container">
+            <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Inicio</a><i class="fas fa-chevron-right"></i><span>Sesiones Fotográficas</span>
+            </nav>
+            <div class="hero-cat"><i class="fas fa-camera"></i> Sesiones Fotográficas</div>
+            <h1 class="hero-title">
+                15 mundos<br>
+                <em>tu lente</em>
+            </h1>
+            <p class="hero-desc">Sets temáticos únicos en Bogotá para sesiones editoriales, comerciales y creativas. Cada espacio es una historia diferente.</p>
+            <div class="hero-cta">
+                <a href="#sets" class="btn-primary"><span>Explorar los sets</span><i class="fas fa-images"></i></a>
+                <a href="#tarifas" class="btn-secondary">Ver tarifas <i class="fas fa-arrow-down"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTEO DE SETS -->
+<div class="sets-counter">
+    <div class="container">
+        <div class="counter-inner">
+            <div class="counter-num" id="counterNum">15</div>
+            <div class="counter-text">
+                <strong>Sets temáticos</strong>
+                <span>Disponibles 24/7 con reserva previa · Bogotá, Colombia</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SETS MASONRY -->
+<section class="sets-section" id="sets">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Elige tu ambientación</span>
+            <h2 class="section-title">Explora los <span class="highlight">sets</span></h2>
+            <p class="section-subtitle">Cada set es un universo visual diferente</p>
+        </div>
+    </div>
+    <div class="sets-masonry">
+        <div class="set-item si-1 reveal">
+            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&q=80" alt="Set industrial — ladrillo y concreto" loading="lazy">
+            <div class="set-item-label"><strong>Industrial Raw</strong><span>Ladrillo · Concreto · Acero</span></div>
+        </div>
+        <div class="set-item si-2 reveal">
+            <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=800&q=80" alt="Set ciclorama blanco infinito" loading="lazy">
+            <div class="set-item-label"><strong>Ciclorama Blanco</strong><span>Infinito · 12m × 6m</span></div>
+        </div>
+        <div class="set-item si-3 reveal">
+            <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=600&q=80" alt="Set oscuro misterioso" loading="lazy">
+            <div class="set-item-label"><strong>Dark Room</strong><span>Bajo llave · Misterioso</span></div>
+        </div>
+        <div class="set-item si-4 reveal">
+            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=700&q=80" alt="Set vintage retro" loading="lazy">
+            <div class="set-item-label"><strong>Vintage</strong><span>Retro · 70s · Nostálgico</span></div>
+        </div>
+        <div class="set-item si-5 reveal">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=80" alt="Set moderno minimalista" loading="lazy">
+            <div class="set-item-label"><strong>Minimal</strong><span>Limpio · Contemporáneo</span></div>
+        </div>
+        <div class="set-item si-6 reveal">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=80" alt="Set elegante para retratos" loading="lazy">
+            <div class="set-item-label"><strong>Elegance</strong><span>Editorial · Luxury</span></div>
+        </div>
+        <div class="set-item si-7 reveal">
+            <img src="https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=700&q=80" alt="Set de oficina para corporativo" loading="lazy">
+            <div class="set-item-label"><strong>Corporate</strong><span>Profesional · Clean</span></div>
+        </div>
+        <div class="set-item si-8 reveal">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80" alt="Set colorido y divertido" loading="lazy">
+            <div class="set-item-label"><strong>Pop Color</strong><span>Vibrante · Alegre</span></div>
+        </div>
+        <div class="set-item si-9 reveal">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80" alt="Set bodega completa" loading="lazy">
+            <div class="set-item-label"><strong>Full Bodega</strong><span>1500m² completos</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- TARIFAS -->
+<section class="tarifas-section" id="tarifas">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Precios y paquetes</span>
+            <h2 class="section-title">Tarifas por <span class="highlight">sesión</span></h2>
+            <p class="section-subtitle">Sin costos ocultos, sin sorpresas</p>
+        </div>
+        <div class="tarifas-grid">
+            <div class="tarifa-card reveal">
+                <div class="tarifa-badge"><i class="fas fa-clock"></i> 3 horas</div>
+                <h3 class="tarifa-nombre">Mini Sesión</h3>
+                <p class="tarifa-tiempo">3 horas · 1 set</p>
+                <p class="tarifa-desc">Ideal para sesiones de retrato, contenido para redes sociales y pruebas de concepto.</p>
+                <ul class="tarifa-incluye">
+                    <li><i class="fas fa-check"></i> Acceso a 1 set de tu elección</li>
+                    <li><i class="fas fa-check"></i> Asistente de producción</li>
+                    <li><i class="fas fa-check"></i> Iluminación básica incluida</li>
+                    <li><i class="fas fa-check"></i> Zona de cambio y tocador</li>
+                    <li><i class="fas fa-check"></i> Parqueadero gratuito</li>
+                </ul>
+                <a href="#contacto" class="tarifa-cta">Consultar precio</a>
+            </div>
+            <div class="tarifa-card featured reveal">
+                <div class="tarifa-badge"><i class="fas fa-star"></i> Más reservado</div>
+                <h3 class="tarifa-nombre">Sesión Completa</h3>
+                <p class="tarifa-tiempo">6 horas · hasta 3 sets</p>
+                <p class="tarifa-desc">La opción favorita de fotógrafos profesionales y marcas. Tiempo suficiente para explorar múltiples ambientaciones.</p>
+                <ul class="tarifa-incluye">
+                    <li><i class="fas fa-check"></i> Acceso a hasta 3 sets</li>
+                    <li><i class="fas fa-check"></i> Iluminación profesional LED</li>
+                    <li><i class="fas fa-check"></i> Asistente de producción dedicado</li>
+                    <li><i class="fas fa-check"></i> Zona de maquillaje y arte</li>
+                    <li><i class="fas fa-check"></i> Props y atrezzo disponibles</li>
+                    <li><i class="fas fa-check"></i> Wi-Fi de alta velocidad</li>
+                </ul>
+                <a href="#contacto" class="tarifa-cta">Consultar precio</a>
+            </div>
+            <div class="tarifa-card reveal">
+                <div class="tarifa-badge"><i class="fas fa-infinity"></i> Full día</div>
+                <h3 class="tarifa-nombre">Día Completo</h3>
+                <p class="tarifa-tiempo">10 horas · sets ilimitados</p>
+                <p class="tarifa-desc">Acceso total para producciones comerciales, campañas de moda o proyectos editoriales de gran escala.</p>
+                <ul class="tarifa-incluye">
+                    <li><i class="fas fa-check"></i> Acceso a todos los sets (15)</li>
+                    <li><i class="fas fa-check"></i> Ciclorama sin costo adicional</li>
+                    <li><i class="fas fa-check"></i> Equipo técnico completo</li>
+                    <li><i class="fas fa-check"></i> Director de arte disponible</li>
+                    <li><i class="fas fa-check"></i> Catering coordinado</li>
+                    <li><i class="fas fa-check"></i> Edición básica incluida</li>
+                </ul>
+                <a href="#contacto" class="tarifa-cta">Consultar precio</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PARA QUIÉN -->
+<section class="quien-section" id="quien">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">¿Para quién es ideal?</span>
+            <h2 class="section-title">Creado para <span class="highlight">creativos</span></h2>
+        </div>
+        <div class="quien-grid">
+            <div class="quien-card reveal">
+                <i class="fas fa-camera-retro"></i>
+                <h3>Fotógrafos</h3>
+                <p>El espacio que llevabas buscando para diferenciarte y ofrecer algo que ningún otro estudio tiene.</p>
+                <ul>
+                    <li>Retratos y editorial</li>
+                    <li>Moda y lookbooks</li>
+                    <li>Fotografía de producto</li>
+                    <li>Quinceañeros y bodas</li>
+                </ul>
+            </div>
+            <div class="quien-card reveal">
+                <i class="fas fa-store"></i>
+                <h3>Marcas y Empresas</h3>
+                <p>Contenido de alta calidad para catálogos, e-commerce, redes sociales y campañas publicitarias.</p>
+                <ul>
+                    <li>Fotografía de producto</li>
+                    <li>Campañas digitales</li>
+                    <li>Catálogos de moda</li>
+                    <li>Contenido para RRSS</li>
+                </ul>
+            </div>
+            <div class="quien-card reveal">
+                <i class="fas fa-palette"></i>
+                <h3>Artistas y Creativos</h3>
+                <p>Un espacio sin restricciones para proyectos artísticos, experimentales y de autor.</p>
+                <ul>
+                    <li>Proyectos de arte</li>
+                    <li>Portafolios creativos</li>
+                    <li>Video clips</li>
+                    <li>Contenido experimental</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- INFO PRÁCTICA -->
+<section class="info-section">
+    <div class="container">
+        <div class="info-grid">
+            <div class="info-item reveal">
+                <i class="fas fa-calendar-check"></i>
+                <strong>Reserva con anticipación</strong>
+                <p>Disponibilidad de lunes a domingo. Los sets más populares se reservan con 1–2 semanas de anticipación.</p>
+            </div>
+            <div class="info-item reveal">
+                <i class="fas fa-clock"></i>
+                <strong>Horario de acceso</strong>
+                <p>Acceso desde las 6am hasta las 12am. Sesiones nocturnas disponibles con previo acuerdo.</p>
+            </div>
+            <div class="info-item reveal">
+                <i class="fas fa-box-open"></i>
+                <strong>Props y atrezzo</strong>
+                <p>Inventario de mobiliario, telas, plantas y elementos decorativos disponibles para ambientar tu sesión.</p>
+            </div>
+            <div class="info-item reveal">
+                <i class="fas fa-car"></i>
+                <strong>Parqueadero gratuito</strong>
+                <p>Amplio parqueadero en el lugar para ti, tu equipo y clientes. Sin costo adicional con cualquier reserva.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section" id="contacto">
+    <div class="container">
+        <div class="cta-inner reveal">
+            <span class="cta-eyebrow">¿Lista tu próxima sesión?</span>
+            <h2 class="cta-title">Reserva tu <span class="highlight">set hoy</span></h2>
+            <p class="cta-sub">Cuéntanos qué tipo de sesión necesitas y verificamos disponibilidad en minutos.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/573104889023?text=Hola%20Bodega%2017!%20Me%20interesa%20reservar%20un%20set%20para%20una%20sesi%C3%B3n%20fotogr%C3%A1fica."
+                   target="_blank" rel="noopener" class="btn-primary">
+                    <span>WhatsApp directo</span><i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="index.html#contacto" class="btn-secondary">Formulario de contacto <i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer-mini">
+    <div class="container">
+        <div class="footer-mini-inner">
+            <a href="index.html" class="footer-logo">BODEGA<span class="highlight">17</span></a>
+            <nav class="footer-links">
+                <a href="bodas.html">Bodas</a>
+                <a href="audiovisual.html">Audiovisual</a>
+                <a href="corporativo.html">Corporativo</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+            <p class="footer-copy">&copy; 2026 Bodega 17 · Bogotá</p>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/573104889023" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', window.scrollY > 60); }, { passive: true });
+const heroBg = document.getElementById('heroBg');
+window.addEventListener('scroll', () => { if (heroBg) heroBg.style.transform = `translateY(${window.scrollY * 0.2}px)`; }, { passive: true });
+
+// Counter animado para el "15"
+const counterEl = document.getElementById('counterNum');
+let counterDone = false;
+const cio = new IntersectionObserver((entries) => {
+    if (counterDone) return;
+    entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        counterDone = true; cio.disconnect();
+        let v = 0;
+        const id = setInterval(() => {
+            v++; counterEl.textContent = v;
+            if (v >= 15) clearInterval(id);
+        }, 80);
+    });
+}, { threshold: 0.5 });
+const counterWrap = document.querySelector('.sets-counter');
+if (counterWrap) cio.observe(counterWrap);
+
+// Reveal
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const siblings = Array.from(e.target.parentElement.querySelectorAll('.reveal, .reveal-left, .reveal-right'));
+        const idx = siblings.indexOf(e.target);
+        setTimeout(() => e.target.classList.add('visible'), idx * 80);
+        io.unobserve(e.target);
+    });
+}, { threshold: 0.08, rootMargin: '-20px 0px' });
+revealEls.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight) { el.classList.add('visible'); } else { io.observe(el); }
+});
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (!target) return; e.preventDefault();
+        const offset = navbar.getBoundingClientRect().height + 8;
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.pageYOffset - offset, behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

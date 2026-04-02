@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producción Audiovisual | Bodega 17 Bogotá</title>
+    <meta name="description" content="Sets profesionales para cine, TV, publicidad y contenido digital en Bogotá. Ciclorama 12x6m, rigging certificado, blackout total. Bodega 17.">
+    <link rel="canonical" href="https://bodega17.com/audiovisual.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+    :root {
+        --green:      #8cc63f;
+        --green-glow: rgba(140,198,63,.3);
+        --green-soft: rgba(140,198,63,.10);
+        --yellow:     #d4e157;
+        --black:      #090909;
+        --black2:     #0f0f0f;
+        --black3:     #181818;
+        --white:      #f0f0f0;
+        --gray:       #888888;
+        --gray-dark:  #444444;
+        --border:     #1e1e1e;
+        --fd: 'Bebas Neue', Impact, sans-serif;
+        --fb: 'Space Grotesk', system-ui, sans-serif;
+        --tr: all 0.3s cubic-bezier(.4,0,.2,1);
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { overflow-x:hidden; scroll-behavior:smooth; }
+    body { font-family:var(--fb); background:var(--black); color:var(--white); line-height:1.65; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+    img  { max-width:100%; height:auto; display:block; }
+    a    { text-decoration:none; color:inherit; transition:var(--tr); }
+    ul   { list-style:none; }
+    .container { max-width:1200px; margin:0 auto; padding:0 24px; }
+    .highlight  { color:var(--green); }
+
+    /* NAVBAR */
+    .navbar { position:fixed; top:0; left:0; width:100%; z-index:1000; padding:18px 0; transition:var(--tr); }
+    .navbar.scrolled { background:rgba(9,9,9,.97); backdrop-filter:blur(14px); padding:12px 0; border-bottom:1px solid var(--border); }
+    .nav-wrapper { display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-family:var(--fd); font-size:1.8rem; letter-spacing:.06em; text-transform:uppercase; }
+    .logo:hover { opacity:.8; }
+    .nav-back { display:inline-flex; align-items:center; gap:8px; font-size:.76rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(240,240,240,.65); transition:var(--tr); }
+    .nav-back:hover { color:var(--green); }
+    .btn-primary-nav { padding:9px 22px; background:var(--green); color:var(--black); font-family:var(--fd); font-size:1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid var(--green); transition:var(--tr); }
+    .btn-primary-nav:hover { background:var(--yellow); border-color:var(--yellow); }
+
+    /* HERO — oscuro, técnico, cinematográfico */
+    .hero { height:100vh; min-height:640px; position:relative; display:flex; align-items:center; overflow:hidden; }
+    .hero-bg {
+        position:absolute; inset:0;
+        background-image: url('https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=1600&q=85');
+        background-size:cover; background-position:center 30%;
+        filter:brightness(.35) saturate(.5);
+        will-change:transform;
+    }
+    /* Overlay con grid técnico */
+    .hero-grid-overlay {
+        position:absolute; inset:0; pointer-events:none;
+        background:
+            repeating-linear-gradient(90deg,rgba(140,198,63,.025) 0,rgba(140,198,63,.025) 1px,transparent 1px,transparent 80px),
+            repeating-linear-gradient(0deg,rgba(140,198,63,.025) 0,rgba(140,198,63,.025) 1px,transparent 1px,transparent 80px);
+    }
+    .hero-overlay { position:absolute; inset:0; background:linear-gradient(90deg, rgba(9,9,9,.9) 0%, rgba(9,9,9,.5) 60%, rgba(9,9,9,.1) 100%); }
+    .hero-content { position:relative; z-index:2; padding:0 0; width:100%; }
+    .hero-breadcrumb { display:flex; align-items:center; gap:10px; font-size:.7rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:rgba(240,240,240,.4); margin-bottom:20px; }
+    .hero-breadcrumb span { color:var(--green); }
+    .hero-breadcrumb i { font-size:.6rem; }
+    .hero-cat { display:inline-flex; align-items:center; gap:8px; padding:5px 14px; border:1px solid rgba(140,198,63,.4); font-size:.7rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--green); background:rgba(140,198,63,.08); margin-bottom:20px; }
+    .hero-title { font-family:var(--fd); font-size:clamp(3.2rem,8vw,7.5rem); font-weight:400; line-height:.9; letter-spacing:.02em; text-transform:uppercase; margin-bottom:24px; max-width:700px; }
+    .hero-title em { display:block; -webkit-text-stroke:2px var(--green); color:transparent; font-style:normal; }
+    .hero-desc { font-size:1rem; color:rgba(240,240,240,.68); max-width:500px; line-height:1.75; margin-bottom:36px; }
+    .hero-cta { display:flex; gap:14px; flex-wrap:wrap; }
+    .btn-primary { display:inline-flex; align-items:center; gap:8px; padding:13px 34px; background:var(--green); color:var(--black); font-family:var(--fd); font-size:1.1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid var(--green); position:relative; overflow:hidden; cursor:pointer; transition:var(--tr); clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px)); }
+    .btn-primary::before { content:''; position:absolute; inset:0; background:var(--yellow); transform:translateX(-101%); transition:transform .35s ease; z-index:0; }
+    .btn-primary span, .btn-primary i { position:relative; z-index:1; }
+    .btn-primary:hover::before { transform:translateX(0); }
+    .btn-primary:hover { border-color:var(--yellow); }
+    .btn-secondary { display:inline-flex; align-items:center; gap:8px; padding:13px 34px; background:transparent; color:var(--white); font-family:var(--fd); font-size:1.1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid rgba(240,240,240,.25); cursor:pointer; transition:var(--tr); clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px)); }
+    .btn-secondary:hover { border-color:var(--green); color:var(--green); }
+
+    /* TICKER TÉCNICO */
+    .ticker { background:var(--green); overflow:hidden; padding:10px 0; }
+    .ticker-track { display:flex; gap:0; animation:tickerRun 20s linear infinite; white-space:nowrap; }
+    .ticker-track:hover { animation-play-state:paused; }
+    .ticker-item { padding:0 40px; font-family:var(--fd); font-size:1rem; letter-spacing:.14em; text-transform:uppercase; color:var(--black); border-right:2px solid rgba(9,9,9,.2); flex-shrink:0; }
+    @keyframes tickerRun { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+    /* SPECS SECTION — especificaciones técnicas */
+    .specs-section { padding:110px 0; background:var(--black2); }
+    .section-header { text-align:center; margin-bottom:60px; }
+    .eyebrow { display:block; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--green); margin-bottom:12px; }
+    .section-title { font-family:var(--fd); font-size:clamp(2.4rem,5vw,4rem); font-weight:400; line-height:.95; letter-spacing:.04em; text-transform:uppercase; margin-bottom:16px; }
+    .section-subtitle { font-size:.76rem; color:var(--gray); text-transform:uppercase; letter-spacing:.18em; }
+    .specs-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; }
+    .spec-card {
+        background:var(--black3); padding:36px 28px;
+        border:1px solid var(--border); border-top:3px solid transparent;
+        transition:var(--tr); position:relative; overflow:hidden;
+    }
+    .spec-card::after { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 50% 0%,rgba(140,198,63,.06),transparent 70%); opacity:0; transition:opacity .4s; }
+    .spec-card:hover { border-top-color:var(--green); transform:translateY(-3px); }
+    .spec-card:hover::after { opacity:1; }
+    .spec-icon { font-size:2rem; color:var(--green); margin-bottom:16px; }
+    .spec-card h3 { font-family:var(--fd); font-size:1.5rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:10px; }
+    .spec-card p { font-size:.86rem; color:var(--gray); line-height:1.65; margin-bottom:16px; }
+    .spec-tag { display:inline-block; padding:3px 10px; background:var(--green-soft); border:1px solid rgba(140,198,63,.25); font-size:.66rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--green); margin:3px 2px 0; }
+
+    /* SETS SECTION */
+    .sets-section { padding:110px 0; background:var(--black); }
+    .sets-grid { display:grid; grid-template-columns:1fr 1fr; gap:3px; margin-top:60px; }
+    .set-card { position:relative; overflow:hidden; cursor:pointer; }
+    .set-card-img { height:380px; }
+    .set-card-img img { width:100%; height:100%; object-fit:cover; filter:brightness(.6) saturate(.6); transition:transform .8s ease, filter .5s ease; }
+    .set-card:hover .set-card-img img { transform:scale(1.06); filter:brightness(.42) saturate(.5); }
+    .set-card-overlay { position:absolute; inset:0; padding:28px; display:flex; flex-direction:column; justify-content:flex-end; background:linear-gradient(to top, rgba(9,9,9,.9) 0%, transparent 55%); }
+    .set-card::after { content:''; position:absolute; bottom:0; left:0; right:0; height:3px; background:var(--green); transform:scaleX(0); transform-origin:left; transition:transform .4s ease; }
+    .set-card:hover::after { transform:scaleX(1); }
+    .set-label { display:inline-flex; align-items:center; gap:6px; padding:4px 12px; border:1px solid rgba(140,198,63,.35); font-size:.66rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--green); background:rgba(140,198,63,.08); margin-bottom:10px; width:fit-content; }
+    .set-card h3 { font-family:var(--fd); font-size:2rem; letter-spacing:.04em; text-transform:uppercase; margin-bottom:6px; }
+    .set-card p { font-size:.84rem; color:rgba(240,240,240,.6); line-height:1.55; opacity:0; transform:translateY(10px); transition:opacity .35s ease, transform .35s ease; }
+    .set-card:hover p { opacity:1; transform:translateY(0); }
+
+    /* COMPARATIVA DE ESPACIOS */
+    .compare-section { padding:110px 0; background:var(--black2); }
+    .compare-grid { display:grid; grid-template-columns:1fr 1fr; gap:2px; margin-top:60px; }
+    .compare-card { background:var(--black3); border:1px solid var(--border); overflow:hidden; }
+    .compare-header { padding:28px 32px; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; }
+    .compare-header h3 { font-family:var(--fd); font-size:1.8rem; letter-spacing:.06em; text-transform:uppercase; }
+    .compare-size { font-family:var(--fd); font-size:1.1rem; color:var(--green); letter-spacing:.08em; }
+    .compare-img { height:220px; overflow:hidden; }
+    .compare-img img { width:100%; height:100%; object-fit:cover; filter:brightness(.75) saturate(.7); transition:transform .6s ease; }
+    .compare-card:hover .compare-img img { transform:scale(1.04); }
+    .compare-body { padding:28px 32px; }
+    .compare-features { display:flex; flex-direction:column; gap:10px; margin-bottom:24px; }
+    .compare-features li { display:flex; align-items:flex-start; gap:10px; font-size:.84rem; color:var(--gray); }
+    .compare-features i { color:var(--green); font-size:.72rem; margin-top:4px; flex-shrink:0; }
+    .compare-cta { display:block; text-align:center; padding:11px; background:transparent; border:1px solid var(--border); font-family:var(--fd); font-size:.95rem; letter-spacing:.1em; text-transform:uppercase; color:var(--white); transition:var(--tr); cursor:pointer; }
+    .compare-cta:hover { border-color:var(--green); color:var(--green); background:var(--green-soft); }
+
+    /* CLIENTES */
+    .clientes-section { padding:80px 0; background:var(--black); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+    .clientes-label { text-align:center; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--gray-dark); margin-bottom:36px; }
+    .clientes-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:24px; align-items:center; }
+    .cliente-item { display:flex; align-items:center; justify-content:center; opacity:.3; filter:grayscale(100%) brightness(2); transition:var(--tr); text-align:center; }
+    .cliente-item:hover { opacity:.85; filter:none; }
+    .cliente-item img { max-height:44px; width:auto; }
+
+    /* CTA FINAL */
+    .cta-section { padding:110px 0; background:var(--black2); }
+    .cta-inner { text-align:center; padding:80px 40px; border:1px solid var(--border); border-top:3px solid var(--green); background:radial-gradient(ellipse at 50% 0%,rgba(140,198,63,.06) 0%,transparent 60%); position:relative; overflow:hidden; }
+    .cta-inner::after { content:'BODEGA17'; font-family:var(--fd); font-size:14rem; color:rgba(140,198,63,.03); position:absolute; bottom:-40px; left:50%; transform:translateX(-50%); white-space:nowrap; pointer-events:none; }
+    .cta-eyebrow { display:block; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+    .cta-title { font-family:var(--fd); font-size:clamp(2.8rem,6vw,5.5rem); font-weight:400; line-height:.92; text-transform:uppercase; margin-bottom:20px; }
+    .cta-sub { font-size:.9rem; color:var(--gray); margin-bottom:40px; max-width:500px; margin-left:auto; margin-right:auto; }
+    .cta-buttons { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; position:relative; z-index:1; }
+
+    /* FOOTER MINI */
+    .footer-mini { background:var(--black2); padding:28px 0; border-top:3px solid var(--green); }
+    .footer-mini-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+    .footer-logo { font-family:var(--fd); font-size:1.6rem; letter-spacing:.06em; text-transform:uppercase; }
+    .footer-links { display:flex; gap:24px; }
+    .footer-links a { font-size:.78rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray); transition:var(--tr); }
+    .footer-links a:hover { color:var(--green); }
+    .footer-copy { font-size:.76rem; color:var(--gray-dark); }
+
+    /* WA FLOAT */
+    .wa-float { position:fixed; bottom:32px; right:32px; width:54px; height:54px; background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.7rem; box-shadow:0 4px 20px rgba(37,211,102,.45); z-index:999; animation:waPulse 2.4s ease-in-out infinite; transition:transform .2s ease; }
+    .wa-float:hover { transform:scale(1.1); }
+    @keyframes waPulse { 0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.45)} 50%{box-shadow:0 6px 30px rgba(37,211,102,.7)} }
+
+    /* REVEAL */
+    .reveal { opacity:0; transform:translateY(36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .reveal-left { opacity:0; transform:translateX(-36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal-left.visible { opacity:1; transform:translateX(0); }
+    .reveal-right { opacity:0; transform:translateX(36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal-right.visible { opacity:1; transform:translateX(0); }
+
+    /* RESPONSIVE */
+    @media(max-width:960px) {
+        .specs-grid { grid-template-columns:1fr 1fr; }
+        .sets-grid { grid-template-columns:1fr; }
+        .compare-grid { grid-template-columns:1fr; }
+        .clientes-grid { grid-template-columns:repeat(3,1fr); }
+    }
+    @media(max-width:768px) {
+        .specs-grid { grid-template-columns:1fr; }
+        .hero-cta { flex-direction:column; align-items:flex-start; }
+        .cta-inner { padding:52px 24px; }
+        .footer-mini-inner { flex-direction:column; text-align:center; }
+        .clientes-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">BODEGA<span class="highlight">17</span></a>
+            <a href="index.html" class="nav-back"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+            <a href="#contacto" class="btn-primary-nav">Cotizar producción</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <div class="container">
+            <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Inicio</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Producción Audiovisual</span>
+            </nav>
+            <div class="hero-cat"><i class="fas fa-film"></i> Producción Audiovisual</div>
+            <h1 class="hero-title">
+                Sets para<br>
+                <em>tu visión</em>
+            </h1>
+            <p class="hero-desc">Infraestructura profesional para cine, TV, publicidad y contenido digital. Control total de ambiente, luz y sonido en el corazón de Bogotá.</p>
+            <div class="hero-cta">
+                <a href="#contacto" class="btn-primary"><span>Cotizar mi producción</span><i class="fas fa-film"></i></a>
+                <a href="#specs" class="btn-secondary">Ver especificaciones <i class="fas fa-arrow-down"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+        <span class="ticker-item">Cine</span>
+        <span class="ticker-item">Publicidad</span>
+        <span class="ticker-item">Series TV</span>
+        <span class="ticker-item">Video Clips</span>
+        <span class="ticker-item">Fotografía Comercial</span>
+        <span class="ticker-item">Contenido Digital</span>
+        <span class="ticker-item">Streaming</span>
+        <span class="ticker-item">Desfiles</span>
+        <span class="ticker-item">Cine</span>
+        <span class="ticker-item">Publicidad</span>
+        <span class="ticker-item">Series TV</span>
+        <span class="ticker-item">Video Clips</span>
+        <span class="ticker-item">Fotografía Comercial</span>
+        <span class="ticker-item">Contenido Digital</span>
+        <span class="ticker-item">Streaming</span>
+        <span class="ticker-item">Desfiles</span>
+    </div>
+</div>
+
+<!-- ESPECIFICACIONES TÉCNICAS -->
+<section class="specs-section" id="specs">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Infraestructura técnica</span>
+            <h2 class="section-title">Especificaciones <span class="highlight">profesionales</span></h2>
+            <p class="section-subtitle">Todo lo que una producción de alto nivel necesita</p>
+        </div>
+        <div class="specs-grid">
+            <div class="spec-card reveal">
+                <div class="spec-icon"><i class="fas fa-lightbulb"></i></div>
+                <h3>Iluminación</h3>
+                <p>Sistema de iluminación LED y tungsteno con rigging certificado para cargas de hasta 500 kg. Control DMX centralizado.</p>
+                <span class="spec-tag">DMX 512</span>
+                <span class="spec-tag">LED Fresnels</span>
+                <span class="spec-tag">Rigging 500kg</span>
+                <span class="spec-tag">Blackout total</span>
+            </div>
+            <div class="spec-card reveal">
+                <div class="spec-icon"><i class="fas fa-expand"></i></div>
+                <h3>Ciclorama</h3>
+                <p>Ciclorama infinito de 12m de ancho × 6m de alto × 8m de profundidad. Superficie blanca y negra intercambiable en menos de 2 horas.</p>
+                <span class="spec-tag">12m × 6m × 8m</span>
+                <span class="spec-tag">Infinito</span>
+                <span class="spec-tag">Blanco / Negro</span>
+            </div>
+            <div class="spec-card reveal">
+                <div class="spec-icon"><i class="fas fa-bolt"></i></div>
+                <h3>Energía</h3>
+                <p>Acometida trifásica de 220V con capacidad de 200A. Generador de respaldo 150KVA de entrada automática para producciones críticas.</p>
+                <span class="spec-tag">220V Trifásico</span>
+                <span class="spec-tag">200A</span>
+                <span class="spec-tag">Generador 150KVA</span>
+            </div>
+            <div class="spec-card reveal">
+                <div class="spec-icon"><i class="fas fa-volume-up"></i></div>
+                <h3>Sonido</h3>
+                <p>Tratamiento acústico en paredes y techo. Cuarto de control separado con Pro Tools. Sala de doblaje y grabación de voz disponible.</p>
+                <span class="spec-tag">Acústica tratada</span>
+                <span class="spec-tag">Pro Tools</span>
+                <span class="spec-tag">Sala de doblaje</span>
+            </div>
+            <div class="spec-card reveal">
+                <div class="spec-icon"><i class="fas fa-truck"></i></div>
+                <h3>Acceso</h3>
+                <p>Puerta de carga de 4m × 4m con rampa. Cargue y descargue a nivel para equipos pesados, camiones de producción y camiones grúa.</p>
+                <span class="spec-tag">Puerta 4m×4m</span>
+                <span class="spec-tag">Rampa nivelada</span>
+                <span class="spec-tag">Parqueadero camiones</span>
+            </div>
+            <div class="spec-card reveal">
+                <div class="spec-icon"><i class="fas fa-wifi"></i></div>
+                <h3>Conectividad</h3>
+                <p>Fibra óptica dedicada de 1Gbps simétrico. Puntos de ethernet en toda la bodega. Wi-Fi 6 con capacidad para 200+ dispositivos.</p>
+                <span class="spec-tag">Fibra 1Gbps</span>
+                <span class="spec-tag">Wi-Fi 6</span>
+                <span class="spec-tag">200+ dispositivos</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SETS DE PRODUCCIÓN -->
+<section class="sets-section" id="sets">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Ambientaciones disponibles</span>
+            <h2 class="section-title">Sets para cada <span class="highlight">concepto</span></h2>
+            <p class="section-subtitle">15 mundos listos para tu historia</p>
+        </div>
+    </div>
+    <div class="sets-grid">
+        <div class="set-card reveal">
+            <div class="set-card-img">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80" alt="Set industrial — espacio en bruto Bodega 17" loading="lazy">
+            </div>
+            <div class="set-card-overlay">
+                <div class="set-label"><i class="fas fa-industry"></i> Industrial Raw</div>
+                <h3>Bodega en Bruto</h3>
+                <p>Paredes de ladrillo, vigas expuestas, pisos de concreto pulido. El set más demandado para publicidad y moda.</p>
+            </div>
+        </div>
+        <div class="set-card reveal">
+            <div class="set-card-img">
+                <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=900&q=80" alt="Set ciclorama blanco Bodega X" loading="lazy">
+            </div>
+            <div class="set-card-overlay">
+                <div class="set-label"><i class="fas fa-circle"></i> Ciclorama</div>
+                <h3>Ciclorama Infinito</h3>
+                <p>12m × 6m × 8m en blanco o negro. Ideal para fotografía de producto, moda y green screen.</p>
+            </div>
+        </div>
+        <div class="set-card reveal">
+            <div class="set-card-img">
+                <img src="https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=900&q=80" alt="Set oficina minimalista para producciones" loading="lazy">
+            </div>
+            <div class="set-card-overlay">
+                <div class="set-label"><i class="fas fa-building"></i> Corporate</div>
+                <h3>Ambiente Corporativo</h3>
+                <p>Set de oficina moderna con mobiliario intercambiable. Perfecto para entrevistas, testimoniales y contenido B2B.</p>
+            </div>
+        </div>
+        <div class="set-card reveal">
+            <div class="set-card-img">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=900&q=80" alt="Set moderno para eventos y streaming" loading="lazy">
+            </div>
+            <div class="set-card-overlay">
+                <div class="set-label"><i class="fas fa-broadcast-tower"></i> Streaming</div>
+                <h3>Estudio Live</h3>
+                <p>Configurado para transmisiones en vivo, podcasts, presentaciones de producto y lanzamientos virtuales.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COMPARATIVA BODEGAS -->
+<section class="compare-section" id="espacios">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Elige tu espacio</span>
+            <h2 class="section-title">Bodega A vs <span class="highlight">Bodega X</span></h2>
+            <p class="section-subtitle">Dos opciones, un mismo nivel de profesionalismo</p>
+        </div>
+        <div class="compare-grid">
+            <div class="compare-card reveal-left">
+                <div class="compare-header">
+                    <h3>Bodega A</h3>
+                    <span class="compare-size">600m²</span>
+                </div>
+                <div class="compare-img">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" alt="Bodega A — 600m²" loading="lazy">
+                </div>
+                <div class="compare-body">
+                    <ul class="compare-features">
+                        <li><i class="fas fa-check-circle"></i> Producciones de gran formato</li>
+                        <li><i class="fas fa-check-circle"></i> Techos de 8m — grúas y drones</li>
+                        <li><i class="fas fa-check-circle"></i> Luz natural controlable</li>
+                        <li><i class="fas fa-check-circle"></i> Ideal para comerciales de TV</li>
+                        <li><i class="fas fa-check-circle"></i> Acceso vehículo de carga</li>
+                    </ul>
+                    <a href="#contacto" class="compare-cta">Cotizar Bodega A</a>
+                </div>
+            </div>
+            <div class="compare-card reveal-right">
+                <div class="compare-header">
+                    <h3>Bodega X</h3>
+                    <span class="compare-size">400m²</span>
+                </div>
+                <div class="compare-img">
+                    <img src="https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=800&q=80" alt="Bodega X — 400m²" loading="lazy">
+                </div>
+                <div class="compare-body">
+                    <ul class="compare-features">
+                        <li><i class="fas fa-check-circle"></i> Ciclorama 12m × 6m incluido</li>
+                        <li><i class="fas fa-check-circle"></i> Blackout total garantizado</li>
+                        <li><i class="fas fa-check-circle"></i> Rigging certificado 500kg</li>
+                        <li><i class="fas fa-check-circle"></i> Ideal para fotografía y video clips</li>
+                        <li><i class="fas fa-check-circle"></i> Sala de maquillaje y arte</li>
+                    </ul>
+                    <a href="#contacto" class="compare-cta">Cotizar Bodega X</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CLIENTES / MARCAS -->
+<section class="clientes-section">
+    <div class="container">
+        <p class="clientes-label">Producciones y marcas que han confiado en nosotros</p>
+        <div class="clientes-grid">
+            <div class="cliente-item"><img src="https://via.placeholder.com/160x50/111/8cc63f?text=MARCA+1" alt="Marca 1" loading="lazy"></div>
+            <div class="cliente-item"><img src="https://via.placeholder.com/160x50/111/8cc63f?text=MARCA+2" alt="Marca 2" loading="lazy"></div>
+            <div class="cliente-item"><img src="https://via.placeholder.com/160x50/111/8cc63f?text=MARCA+3" alt="Marca 3" loading="lazy"></div>
+            <div class="cliente-item"><img src="https://via.placeholder.com/160x50/111/8cc63f?text=MARCA+4" alt="Marca 4" loading="lazy"></div>
+            <div class="cliente-item"><img src="https://via.placeholder.com/160x50/111/8cc63f?text=MARCA+5" alt="Marca 5" loading="lazy"></div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section" id="contacto">
+    <div class="container">
+        <div class="cta-inner reveal">
+            <span class="cta-eyebrow">¿Lista tu próxima producción?</span>
+            <h2 class="cta-title">Hablemos de<br><span class="highlight">tu proyecto</span></h2>
+            <p class="cta-sub">Cuéntanos tu concepto y te enviamos disponibilidad y cotización en menos de 24 horas hábiles.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/573104889023?text=Hola%20Bodega%2017!%20Me%20interesa%20cotizar%20una%20producci%C3%B3n%20audiovisual."
+                   target="_blank" rel="noopener" class="btn-primary">
+                    <span>WhatsApp directo</span><i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="index.html#contacto" class="btn-secondary">Formulario de contacto <i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER MINI -->
+<footer class="footer-mini">
+    <div class="container">
+        <div class="footer-mini-inner">
+            <a href="index.html" class="footer-logo">BODEGA<span class="highlight">17</span></a>
+            <nav class="footer-links">
+                <a href="bodas.html">Bodas</a>
+                <a href="corporativo.html">Corporativo</a>
+                <a href="sesiones.html">Sesiones</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+            <p class="footer-copy">&copy; 2026 Bodega 17 · Bogotá</p>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/573104889023" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+const heroBg = document.getElementById('heroBg');
+window.addEventListener('scroll', () => {
+    if (heroBg) heroBg.style.transform = `translateY(${window.scrollY * 0.2}px)`;
+}, { passive: true });
+
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const siblings = Array.from(e.target.parentElement.querySelectorAll('.reveal, .reveal-left, .reveal-right'));
+        const idx = siblings.indexOf(e.target);
+        setTimeout(() => e.target.classList.add('visible'), idx * 90);
+        io.unobserve(e.target);
+    });
+}, { threshold: 0.1, rootMargin: '-30px 0px' });
+
+revealEls.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight) { el.classList.add('visible'); }
+    else { io.observe(el); }
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+        const offset = navbar.getBoundingClientRect().height + 8;
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.pageYOffset - offset, behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

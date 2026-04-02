@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- =============================================
+         SEO — TÍTULOS Y META
+         Regla: title < 60 chars, description 120-160 chars
+    ============================================= -->
+    <title>Bodega 17 | Espacios para Eventos y Producciones en Bogotá</title>
+    <meta name="description" content="Alquiler de espacios únicos en Bogotá. Bodega industrial para bodas, eventos corporativos, producciones audiovisuales y sesiones fotográficas. 15 sets · 1500m².">
+    <meta name="keywords" content="bodega eventos bogotá, alquiler espacios bodas bogotá, locación grabación bogotá, espacios corporativos, sesiones fotográficas bogotá, venue bogotá">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Bodega 17">
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website">
+    <meta property="og:title"       content="Bodega 17 | Espacios Únicos para Eventos en Bogotá">
+    <meta property="og:description" content="1500m² · 15 Sets · 500+ Eventos. El venue más versátil de Bogotá.">
+    <meta property="og:image"       content="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80">
+    <meta property="og:url"         content="https://bodega17.com">
+    <meta property="og:locale"      content="es_CO">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card"        content="summary_large_image">
+    <meta name="twitter:title"       content="Bodega 17 | Venue Premium Bogotá">
+    <meta name="twitter:description" content="1500m² · 15 Sets · 500+ Eventos realizados.">
+    <meta name="twitter:image"       content="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80">
+
+    <link rel="canonical" href="https://bodega17.com">
+
+    <!-- =============================================
+         JSON-LD SCHEMA.ORG
+         WHY: Rich snippets en Google mejoran CTR hasta 30%.
+         EventVenue + FAQ + LocalBusiness = triple cobertura
+    ============================================= -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "EventVenue",
+                "name": "Bodega 17",
+                "description": "Antigua fábrica reconvertida en el espacio más versátil de Bogotá. 1500m², 15 sets temáticos.",
+                "url": "https://bodega17.com",
+                "telephone": "+573104889023",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Bogotá",
+                    "addressRegion": "Cundinamarca",
+                    "addressCountry": "CO"
+                },
+                "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": "4.7110",
+                    "longitude": "-74.0721"
+                },
+                "openingHoursSpecification": [
+                    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" }
+                ],
+                "amenityFeature": [
+                    { "@type": "LocationFeatureSpecification", "name": "Parqueadero", "value": true },
+                    { "@type": "LocationFeatureSpecification", "name": "Acceso para personas con movilidad reducida", "value": true },
+                    { "@type": "LocationFeatureSpecification", "name": "Aire acondicionado", "value": true }
+                ],
+                "sameAs": [
+                    "https://www.instagram.com/bodega17locaciones",
+                    "https://www.linkedin.com/company/bodega17"
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "¿Cuántas personas caben en Bodega 17?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Bodega 17 tiene capacidad para hasta 400 personas en Bodega A (600m²), 250 en Bodega X (400m²), y diferentes configuraciones en sus 15 sets temáticos." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Se pueden realizar producciones audiovisuales en Bodega 17?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Sí. Bodega X cuenta con sistema de rigging certificado, ciclorama de 12m x 6m, control de luz total (blackout) y generador de respaldo. Ideal para cine, TV y publicidad." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Bodega 17 ofrece servicio de bodas completo?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Sí. Ofrecemos paquetes todo incluido con iluminación, sonido, decoración, director de eventos y parqueadero VIP. Consulta disponibilidad por WhatsApp." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "¿Está disponible 24/7?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Los espacios están disponibles 24/7 con reserva previa. La oficina de atención funciona de lunes a viernes de 9am a 6pm." }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <!-- =============================================
+         PERFORMANCE — PRELOAD DE RECURSOS CRÍTICOS
+         WHY: preconnect elimina latencia DNS/TCP en LCP.
+              preload de fuentes evita FOUT (Flash of Unstyled Text)
+    ============================================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <!-- Fuentes críticas cargadas con display=swap (evita bloqueo de render) -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Preload del CSS crítico -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Font Awesome — defer para no bloquear render -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+
+    <!-- =============================================
+         GSAP 3 + ScrollTrigger — reemplaza AOS
+         WHY: GSAP está optimizado para 60fps con RAF interno;
+              ScrollTrigger tiene menor overhead que AOS en scroll
+    ============================================= -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="container">
+        <div class="nav-wrapper">
+            <a href="#home" class="logo" aria-label="Bodega 17 — inicio">BODEGA<span class="highlight">17</span></a>
+            <div class="header-social-links" aria-label="Redes sociales">
+                <a href="https://www.instagram.com/bodega17locaciones" target="_blank" rel="noopener" class="header-social-icon" aria-label="Instagram de Bodega 17"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/company/bodega17"     target="_blank" rel="noopener" class="header-social-icon" aria-label="LinkedIn de Bodega 17"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home"     class="nav-link">Inicio</a>
+                <a href="#galeria"  class="nav-link">Galería</a>
+                <a href="#eventos"  class="nav-link">Servicios</a>
+                <a href="#espacios" class="nav-link">Espacios</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+                <a href="#contacto" class="btn-primary-nav">Reserva tu visita</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navMenu">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- ===================================================
+     HERO — Sección principal (LCP crítico)
+     La imagen de fondo es CSS, no un <img> — mejora LCP
+=================================================== -->
+<section class="hero" id="home" aria-label="Presentación Bodega 17">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+        <div class="container">
+            <p class="hero-eyebrow">— Donde todo se vuelve realidad —</p>
+            <h1 class="hero-title">
+                El Lienzo Perfecto<br>
+                Para Tu <span class="highlight">Historia</span>
+            </h1>
+            <p class="hero-desc">
+                Antigua fábrica reconvertida en el espacio más versátil de Bogotá.<br>
+                1500m² · 15 Sets Personalizables · 500+ Eventos Realizados
+            </p>
+            <div class="hero-cta">
+                <a href="#contacto" class="btn-primary">Agenda tu visita</a>
+                <a href="#galeria"  class="btn-secondary">Ver galería</a>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-line" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section" aria-label="Nuestros números">
+    <div class="stats-grid">
+        <div class="stat-item">
+            <div class="stat-number" aria-label="Más de 500 eventos realizados">500+</div>
+            <div class="stat-label">Eventos Realizados</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" aria-label="1500 metros cuadrados de espacio">1500m²</div>
+            <div class="stat-label">De Espacio</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" aria-label="15 sets únicos">15</div>
+            <div class="stat-label">Sets Únicos</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" aria-label="Disponibilidad 24 horas 7 días">24/7</div>
+            <div class="stat-label">Disponibilidad</div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about" aria-labelledby="about-title">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-img-col" data-aos="fade-right">
+                <div class="about-img-wrap">
+                    <!-- fetchpriority="high" en imagen principal de la sección -->
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=85"
+                         alt="Interior de Bodega 17 — espacio industrial para eventos en Bogotá con techos altos y vigas originales"
+                         width="900" height="520">
+                    <div class="about-badge" aria-label="Más de 10 años de experiencia">
+                        <span class="badge-num">10+</span>
+                        <span class="badge-txt">Años de<br>experiencia</span>
+                    </div>
+                    <div class="about-tag"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Bogotá, Colombia</div>
+                </div>
+                <div class="about-img-second">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500&q=80"
+                         alt="Evento de boda realizado en Bodega 17 Bogotá"
+                         loading="lazy" decoding="async" width="500" height="350">
+                </div>
+            </div>
+            <div class="about-text-col" data-aos="fade-left" data-aos-delay="150">
+                <span class="section-eyebrow">Nuestra Historia</span>
+                <h2 class="section-title" id="about-title">Espacios que Inspiran <span class="highlight">Momentos Únicos</span></h2>
+                <p class="about-lead">Bodega 17 es el resultado de transformar una antigua fábrica en el espacio más versátil de Bogotá. Con más de 1500m² distribuidos en diferentes ambientes, ofrecemos el escenario perfecto para dar vida a tus ideas.</p>
+                <p class="about-body">Desde bodas de ensueño hasta producciones audiovisuales profesionales, nuestros 15 sets personalizables se adaptan a cada visión creativa. Cada rincón ha sido diseñado para ser un lienzo en blanco que tu imaginación puede convertir en realidad.</p>
+                <ul class="about-pillars" aria-label="Nuestros pilares">
+                    <li>
+                        <div class="pillar-icon"><i class="fas fa-expand-arrows-alt" aria-hidden="true"></i></div>
+                        <div><strong>Máxima versatilidad</strong><span>15 sets que se adaptan a cualquier visión creativa o producción</span></div>
+                    </li>
+                    <li>
+                        <div class="pillar-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
+                        <div><strong>Atención personalizada</strong><span>Un equipo dedicado desde la primera consulta hasta el día del evento</span></div>
+                    </li>
+                    <li>
+                        <div class="pillar-icon"><i class="fas fa-map-pin" aria-hidden="true"></i></div>
+                        <div><strong>Ubicación privilegiada</strong><span>En el corazón de Bogotá, accesible y con parqueadero disponible</span></div>
+                    </li>
+                </ul>
+                <div class="about-ctas">
+                    <a href="#contacto" class="btn-primary">Conoce más</a>
+                    <a href="#espacios" class="link-arrow">Ver espacios <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ESPACIOS TABS -->
+<section class="espacios-section" id="espacios" aria-labelledby="espacios-title">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-eyebrow">El escenario perfecto</span>
+            <h2 class="section-title" id="espacios-title">Nuestros <span class="highlight">Espacios</span></h2>
+            <p class="section-subtitle">Descubre la versatilidad de cada ambiente</p>
+        </div>
+    </div>
+
+    <div class="espacios-tabs" role="tablist" aria-label="Seleccionar espacio">
+        <button class="etab active" data-idx="0" role="tab" aria-selected="true"  aria-controls="panel-0" id="tab-0"><span class="etab-name">Bodega A</span><span class="etab-size">600m²</span></button>
+        <button class="etab"        data-idx="1" role="tab" aria-selected="false" aria-controls="panel-1" id="tab-1"><span class="etab-name">Bodega X</span><span class="etab-size">400m²</span></button>
+        <button class="etab"        data-idx="2" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2"><span class="etab-name">Sets Temáticos</span><span class="etab-size">15 sets</span></button>
+        <button class="etab"        data-idx="3" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3"><span class="etab-name">Todo Incluido</span><span class="etab-size">Full service</span></button>
+    </div>
+
+    <div class="espacios-panels">
+        <!-- Panel 1: Bodega A -->
+        <div class="epanel active" id="panel-0" role="tabpanel" aria-labelledby="tab-0">
+            <div class="epanel-img">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=85"
+                     alt="Bodega A — 600m² de espacio industrial en Bodega 17 Bogotá"
+                     width="1200" height="800">
+                <span class="epanel-badge">600m²</span>
+                <div class="epanel-img-overlay">
+                    <a href="#contacto" class="btn-overlay"><i class="fas fa-calendar-check" aria-hidden="true"></i> Consultar disponibilidad</a>
+                </div>
+            </div>
+            <div class="epanel-info">
+                <span class="epanel-num">01 / 04</span>
+                <h3 class="epanel-title">Bodega A</h3>
+                <p class="epanel-sub">El gran escenario industrial de Bogotá</p>
+                <p class="epanel-desc">600m² de espacio industrial con techos altos y luz natural. Perfecta para eventos grandes y producciones que requieren amplitud. Techos de hasta 8 metros, vigas originales expuestas y una atmósfera única.</p>
+                <ul class="epanel-features" aria-label="Características Bodega A">
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Capacidad hasta 400 personas</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Techos de 8m con vigas originales</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Iluminación programable</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Sistema de sonido integrado</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Acceso de carga para producción</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Climatización central</li>
+                </ul>
+                <div class="epanel-tags" aria-label="Tipo de eventos">
+                    <span class="etag">Bodas</span><span class="etag">Lanzamientos</span><span class="etag">Conciertos</span><span class="etag">Cine &amp; TV</span>
+                </div>
+                <a href="#contacto" class="btn-primary">Reservar este espacio</a>
+            </div>
+        </div>
+
+        <!-- Panel 2: Bodega X -->
+        <div class="epanel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+            <div class="epanel-img">
+                <img src="https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=1200&q=85"
+                     alt="Bodega X — 400m² para producciones audiovisuales en Bogotá"
+                     loading="lazy" decoding="async" width="1200" height="800">
+                <span class="epanel-badge">400m²</span>
+                <div class="epanel-img-overlay">
+                    <a href="#contacto" class="btn-overlay"><i class="fas fa-calendar-check" aria-hidden="true"></i> Consultar disponibilidad</a>
+                </div>
+            </div>
+            <div class="epanel-info">
+                <span class="epanel-num">02 / 04</span>
+                <h3 class="epanel-title">Bodega X</h3>
+                <p class="epanel-sub">El set profesional de Bogotá</p>
+                <p class="epanel-desc">400m² versátiles para producciones audiovisuales y eventos exclusivos. Equipada con sistema de iluminación profesional, rigging certificado y control total de luz.</p>
+                <ul class="epanel-features" aria-label="Características Bodega X">
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Capacidad hasta 250 personas</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Sistema de rigging certificado</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Ciclorama 12m x 6m</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Control de luz total (blackout)</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Generador de respaldo</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Cuarto de arte y maquillaje</li>
+                </ul>
+                <div class="epanel-tags" aria-label="Tipo de eventos">
+                    <span class="etag">Audiovisual</span><span class="etag">Fotografía</span><span class="etag">Corporativo</span><span class="etag">Desfiles</span>
+                </div>
+                <a href="#contacto" class="btn-primary">Reservar este espacio</a>
+            </div>
+        </div>
+
+        <!-- Panel 3: Sets Temáticos -->
+        <div class="epanel" id="panel-2" role="tabpanel" aria-labelledby="tab-2">
+            <div class="epanel-img">
+                <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=1200&q=85"
+                     alt="Sets Temáticos — 15 ambientaciones únicas para sesiones y eventos"
+                     loading="lazy" decoding="async" width="1200" height="800">
+                <span class="epanel-badge">15 Sets</span>
+                <div class="epanel-img-overlay">
+                    <a href="#contacto" class="btn-overlay"><i class="fas fa-calendar-check" aria-hidden="true"></i> Consultar disponibilidad</a>
+                </div>
+            </div>
+            <div class="epanel-info">
+                <span class="epanel-num">03 / 04</span>
+                <h3 class="epanel-title">Sets Temáticos</h3>
+                <p class="epanel-sub">15 mundos listos para tus historias</p>
+                <p class="epanel-desc">15 ambientaciones únicas que van desde vintage hasta moderno. Cada set diseñado para crear la atmósfera perfecta para sesiones fotográficas, producciones y eventos especiales.</p>
+                <ul class="epanel-features" aria-label="Características Sets Temáticos">
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> 15 sets completamente decorados</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Posibilidad de combinar sets</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Atrezzo y props incluidos</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Asesoría de ambientación</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Disponibles 24/7 con reserva</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Modificables para tu concepto</li>
+                </ul>
+                <div class="epanel-tags" aria-label="Tipo de eventos">
+                    <span class="etag">Sesiones Foto</span><span class="etag">Video Clips</span><span class="etag">Publicidad</span><span class="etag">Digital</span>
+                </div>
+                <a href="#contacto" class="btn-primary">Reservar este espacio</a>
+            </div>
+        </div>
+
+        <!-- Panel 4: Todo Incluido -->
+        <div class="epanel" id="panel-3" role="tabpanel" aria-labelledby="tab-3">
+            <div class="epanel-img">
+                <img src="https://images.unsplash.com/photo-1519167758481-83f29da8c9aa?w=1200&q=85"
+                     alt="Paquete Todo Incluido Bodega 17 — eventos completos en Bogotá"
+                     loading="lazy" decoding="async" width="1200" height="800">
+                <span class="epanel-badge popular">⭐ Popular</span>
+                <div class="epanel-img-overlay">
+                    <a href="#contacto" class="btn-overlay"><i class="fas fa-calendar-check" aria-hidden="true"></i> Consultar disponibilidad</a>
+                </div>
+            </div>
+            <div class="epanel-info">
+                <span class="epanel-num">04 / 04</span>
+                <h3 class="epanel-title">Todo Incluido</h3>
+                <p class="epanel-sub">Tu evento, sin preocupaciones</p>
+                <p class="epanel-desc">Paquetes completos con iluminación, sonido, decoración y más. Servicio integral para que solo te preocupes por disfrutar. Acceso a toda la bodega con equipo de producción dedicado.</p>
+                <ul class="epanel-features" aria-label="Características Todo Incluido">
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Acceso a toda la bodega (1500m²)</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Iluminación y sonido profesional</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Coordinación de decoración</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Director de eventos en sitio</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Parqueadero VIP</li>
+                    <li><i class="fas fa-check-circle" aria-hidden="true"></i> Soporte técnico 24 horas</li>
+                </ul>
+                <div class="epanel-tags" aria-label="Tipo de eventos">
+                    <span class="etag">Bodas Grandes</span><span class="etag">Galas</span><span class="etag">Lanzamientos</span><span class="etag">Aniversarios</span>
+                </div>
+                <a href="#contacto" class="btn-primary">Pedir cotización</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="espacios-controls" aria-label="Controles de navegación de espacios">
+        <button class="econtrol" id="eprev" aria-label="Espacio anterior"><i class="fas fa-arrow-left" aria-hidden="true"></i></button>
+        <div class="eprogress" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso de espacios">
+            <div class="eprogress-bar" id="eprogressBar"></div>
+        </div>
+        <button class="econtrol" id="enext" aria-label="Espacio siguiente"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+    </div>
+</section>
+
+<!-- EVENTOS / SERVICIOS -->
+<section class="eventos-section" id="eventos" aria-labelledby="eventos-title">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-eyebrow">Para cada ocasión</span>
+            <h2 class="section-title" id="eventos-title">Explora los <span class="highlight">Mundos</span></h2>
+            <p class="section-subtitle">Cada evento es una historia única</p>
+        </div>
+
+        <!-- Grid de servicios con article para semántica SEO -->
+        <div class="eventos-grid">
+            <article class="evento-card" data-aos="fade-up">
+                <div class="ec-img">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80"
+                         alt="Bodas en Bodega 17 Bogotá — venue industrial para matrimonios"
+                         loading="lazy" decoding="async" width="800" height="600">
+                </div>
+                <div class="ec-overlay">
+                    <span class="ec-cat"><i class="fas fa-heart" aria-hidden="true"></i> Bodas &amp; Celebraciones</span>
+                    <h3>Bodas &amp; Celebraciones</h3>
+                    <p>El día más importante de tu vida merece un espacio único. Creamos ambientes personalizados para bodas inolvidables.</p>
+                    <a href="bodas.html" class="ec-btn">Ver más <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </article>
+
+            <article class="evento-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="ec-img">
+                    <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=800&q=80"
+                         alt="Producción audiovisual en Bodega 17 — sets para cine TV y publicidad Bogotá"
+                         loading="lazy" decoding="async" width="800" height="600">
+                </div>
+                <div class="ec-overlay">
+                    <span class="ec-cat"><i class="fas fa-film" aria-hidden="true"></i> Producción Audiovisual</span>
+                    <h3>Producción Audiovisual</h3>
+                    <p>Sets profesionales para cine, TV, publicidad y contenido digital. Equipamiento técnico de primera nivel.</p>
+                    <a href="audiovisual.html" class="ec-btn">Ver más <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </article>
+
+            <article class="evento-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="ec-img">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=80"
+                         alt="Eventos corporativos en Bodega 17 — lanzamientos y conferencias en Bogotá"
+                         loading="lazy" decoding="async" width="800" height="600">
+                </div>
+                <div class="ec-overlay">
+                    <span class="ec-cat"><i class="fas fa-briefcase" aria-hidden="true"></i> Eventos Corporativos</span>
+                    <h3>Eventos Corporativos</h3>
+                    <p>Espacios versátiles para lanzamientos, conferencias y activaciones de marca que impresionan.</p>
+                    <a href="corporativo.html" class="ec-btn">Ver más <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </article>
+
+            <article class="evento-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="ec-img">
+                    <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&q=80"
+                         alt="Sesiones fotográficas en Bodega 17 — 15 sets temáticos en Bogotá"
+                         loading="lazy" decoding="async" width="800" height="600">
+                </div>
+                <div class="ec-overlay">
+                    <span class="ec-cat"><i class="fas fa-camera" aria-hidden="true"></i> Sesiones Fotográficas</span>
+                    <h3>Sesiones Fotográficas</h3>
+                    <p>15 sets temáticos para sesiones editoriales, comerciales y creativas. Cada espacio una obra de arte.</p>
+                    <a href="sesiones.html" class="ec-btn">Ver más <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- MARCAS -->
+<section class="brands-section" aria-label="Marcas que confían en Bodega 17">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Marcas que <span class="highlight">Confían</span> en Nosotros</h2>
+        </div>
+        <div class="brands-grid" data-aos="fade-up" data-aos-delay="100" aria-label="Logos de marcas aliadas">
+            <div class="brand-item"><img src="https://via.placeholder.com/200x80/111111/8cc63f?text=MARCA+1" alt="Marca aliada 1" loading="lazy" decoding="async" width="200" height="80"></div>
+            <div class="brand-item"><img src="https://via.placeholder.com/200x80/111111/8cc63f?text=MARCA+2" alt="Marca aliada 2" loading="lazy" decoding="async" width="200" height="80"></div>
+            <div class="brand-item"><img src="https://via.placeholder.com/200x80/111111/8cc63f?text=MARCA+3" alt="Marca aliada 3" loading="lazy" decoding="async" width="200" height="80"></div>
+            <div class="brand-item"><img src="https://via.placeholder.com/200x80/111111/8cc63f?text=MARCA+4" alt="Marca aliada 4" loading="lazy" decoding="async" width="200" height="80"></div>
+            <div class="brand-item"><img src="https://via.placeholder.com/200x80/111111/8cc63f?text=MARCA+5" alt="Marca aliada 5" loading="lazy" decoding="async" width="200" height="80"></div>
+            <div class="brand-item"><img src="https://via.placeholder.com/200x80/111111/8cc63f?text=MARCA+6" alt="Marca aliada 6" loading="lazy" decoding="async" width="200" height="80"></div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALES -->
+<section class="testimonios-section" aria-labelledby="testi-title">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title" id="testi-title">Lo Que Dicen <span class="highlight">Nuestros Clientes</span></h2>
+            <p class="section-subtitle">Experiencias reales de quienes confiaron en nosotros</p>
+        </div>
+    </div>
+    <!-- aria-hidden en el carrusel infinito: el contenido se repite y confunde lectores de pantalla -->
+    <div class="testi-track-wrap" aria-hidden="true">
+        <div class="testi-track">
+            <div class="testi-card"><i class="fas fa-quote-left testi-icon"></i><p>"Espacio increíble para nuestra boda. Todo fue perfecto, superó nuestras expectativas."</p><div class="testi-author"><strong>María &amp; Carlos</strong><span>Boda 2024</span></div></div>
+            <div class="testi-card"><i class="fas fa-quote-left testi-icon"></i><p>"La mejor locación para grabaciones en Bogotá. Sets versátiles y equipo profesional."</p><div class="testi-author"><strong>Producciones XYZ</strong><span>Audiovisual</span></div></div>
+            <div class="testi-card"><i class="fas fa-quote-left testi-icon"></i><p>"Organización impecable. Nuestro evento corporativo fue un éxito total."</p><div class="testi-author"><strong>Empresa ABC</strong><span>Evento Corporativo</span></div></div>
+            <div class="testi-card"><i class="fas fa-quote-left testi-icon"></i><p>"Los sets fotográficos son únicos en Bogotá. Cada sesión es diferente y especial."</p><div class="testi-author"><strong>Studio Flash</strong><span>Sesión Fotográfica</span></div></div>
+            <div class="testi-card"><i class="fas fa-quote-left testi-icon"></i><p>"Excelente atención y flexibilidad. El espacio se adapta a cualquier idea creativa."</p><div class="testi-author"><strong>Laura Méndez</strong><span>Celebración</span></div></div>
+            <div class="testi-card"><i class="fas fa-quote-left testi-icon"></i><p>"Ubicación perfecta, instalaciones de primera. Altamente recomendado en Bogotá."</p><div class="testi-author"><strong>Eventos Premium</strong><span>Organización</span></div></div>
+            <!-- Duplicados para el loop infinito -->
+            <div class="testi-card"><i class="fas fa-quote-left testi-icon"></i><p>"Espacio increíble para nuestra boda. Todo fue perfecto, superó nuestras expectativas."</p><div class="testi-author"><strong>María &amp; Carlos</strong><span>Boda 2024</span></div></div>
+            <div class="testi-card"><i class="fas fa-quote-left testi-icon"></i><p>"La mejor locación para grabaciones en Bogotá. Sets versátiles y equipo profesional."</p><div class="testi-author"><strong>Producciones XYZ</strong><span>Audiovisual</span></div></div>
+        </div>
+    </div>
+    <!-- Versión accesible estática (sólo para screen readers) -->
+    <div class="sr-only-testi" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
+        <ul aria-label="Testimonios de clientes">
+            <li><blockquote>"Espacio increíble para nuestra boda."<cite> — María &amp; Carlos, Boda 2024</cite></blockquote></li>
+            <li><blockquote>"La mejor locación para grabaciones en Bogotá."<cite> — Producciones XYZ, Audiovisual</cite></blockquote></li>
+            <li><blockquote>"Organización impecable. Nuestro evento corporativo fue un éxito total."<cite> — Empresa ABC</cite></blockquote></li>
+        </ul>
+    </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="galeria-section" id="galeria" aria-labelledby="galeria-title">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title" id="galeria-title">Nuestra <span class="highlight">Galería</span></h2>
+            <p class="section-subtitle">Explora los momentos que hemos capturado</p>
+        </div>
+        <!-- role="list" explícito para VoiceOver en Safari -->
+        <div class="galeria-grid" role="list" aria-label="Galería de imágenes Bodega 17">
+            <div class="galeria-item" role="listitem" data-aos="fade-up">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80"
+                     alt="Boda celebrada en Bodega 17 — decoración elegante con iluminación industrial"
+                     loading="lazy" decoding="async" width="600" height="400">
+            </div>
+            <div class="galeria-item" role="listitem" data-aos="fade-up" data-aos-delay="80">
+                <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&q=80"
+                     alt="Evento musical en Bodega 17 — actuación en vivo en espacio industrial Bogotá"
+                     loading="lazy" decoding="async" width="600" height="400">
+            </div>
+            <div class="galeria-item" role="listitem" data-aos="fade-up" data-aos-delay="160">
+                <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80"
+                     alt="Producción audiovisual en Bodega 17 — set de grabación con iluminación profesional"
+                     loading="lazy" decoding="async" width="600" height="400">
+            </div>
+            <div class="galeria-item" role="listitem" data-aos="fade-up" data-aos-delay="240">
+                <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=600&q=80"
+                     alt="Sesión fotográfica en set temático de Bodega 17 Bogotá"
+                     loading="lazy" decoding="async" width="600" height="400">
+            </div>
+            <div class="galeria-item" role="listitem" data-aos="fade-up" data-aos-delay="320">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80"
+                     alt="Fiesta y celebración en Bodega 17 — pista de baile y ambiente festivo"
+                     loading="lazy" decoding="async" width="600" height="400">
+            </div>
+            <div class="galeria-item" role="listitem" data-aos="fade-up" data-aos-delay="400">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&q=80"
+                     alt="Evento corporativo en Bodega 17 — lanzamiento de producto en Bogotá"
+                     loading="lazy" decoding="async" width="600" height="400">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto-section" id="contacto" aria-labelledby="contacto-title">
+    <div class="contacto-banner" role="banner">
+        <div class="container">
+            <div class="cbanner-inner">
+                <span class="cbanner-dot" aria-hidden="true"></span>
+                <p>Agenda disponible para <strong>2025 y 2026</strong> — Fechas premium con disponibilidad limitada</p>
+                <a href="https://wa.me/573104889023" target="_blank" rel="noopener" class="cbanner-wa">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i> Consultar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-eyebrow">¿Listo para empezar?</span>
+            <h2 class="section-title" id="contacto-title">Hagamos Realidad <span class="highlight">Tu Evento</span></h2>
+            <p class="section-subtitle" style="margin-bottom:0">Cuéntanos y te respondemos en menos de 24 horas hábiles.</p>
+        </div>
+
+        <div class="contacto-grid">
+            <!-- Info de contacto -->
+            <address class="contacto-info" data-aos="fade-right" style="font-style:normal;">
+                <h3 class="cinfo-title">Contáctanos directamente</h3>
+                <a href="https://wa.me/573104889023" target="_blank" rel="noopener" class="cwa-block" aria-label="Contactar por WhatsApp al +57 310 488 9023">
+                    <div class="cwa-icon"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+                    <div class="cwa-text">
+                        <strong>WhatsApp</strong>
+                        <span>Respuesta inmediata</span>
+                        <span class="cwa-num">+57 310 488 9023</span>
+                    </div>
+                    <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                </a>
+
+                <div class="cdetails">
+                    <div class="cdetail">
+                        <div class="cdetail-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+                        <div><strong>Ubicación</strong><span>Bogotá, Colombia</span></div>
+                    </div>
+                    <div class="cdetail">
+                        <div class="cdetail-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+                        <div><strong>Teléfono</strong><a href="tel:+573104889023">+57 310 488 9023</a></div>
+                    </div>
+                    <div class="cdetail">
+                        <div class="cdetail-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                        <div><strong>Email</strong><a href="mailto:info@bodega17.com">info@bodega17.com</a></div>
+                    </div>
+                    <div class="cdetail">
+                        <div class="cdetail-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+                        <div><strong>Horario</strong><span>Lun–Vie 9am–6pm · Espacios 24/7</span></div>
+                    </div>
+                </div>
+
+                <div class="ctrust">
+                    <h4>Por qué elegirnos</h4>
+                    <ul>
+                        <li><i class="fas fa-shield-alt" aria-hidden="true"></i> Contrato claro y sin cargos ocultos</li>
+                        <li><i class="fas fa-undo" aria-hidden="true"></i> Política de cancelación flexible</li>
+                        <li><i class="fas fa-eye" aria-hidden="true"></i> Visita de reconocimiento gratuita</li>
+                        <li><i class="fas fa-headset" aria-hidden="true"></i> Asesor dedicado desde el primer contacto</li>
+                        <li><i class="fas fa-star" aria-hidden="true"></i> +500 eventos exitosos nos respaldan</li>
+                    </ul>
+                </div>
+            </address>
+
+            <!-- Formulario -->
+            <div class="contacto-form-col" data-aos="fade-left" data-aos-delay="150">
+                <div class="cform-wrap">
+                    <div class="cform-header">
+                        <h3>Solicitar información</h3>
+                        <p>Completa el formulario y te contactamos a la brevedad.</p>
+                    </div>
+                    <form id="contactForm" novalidate aria-label="Formulario de contacto Bodega 17">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="nombre" name="nombre" placeholder=" " required autocomplete="given-name" aria-required="true">
+                                <label for="nombre">Tu nombre *</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder=" " required autocomplete="email" aria-required="true">
+                                <label for="email">Tu email *</label>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="telefono" name="telefono" placeholder=" " required autocomplete="tel" aria-required="true">
+                                <label for="telefono">Teléfono / WhatsApp *</label>
+                            </div>
+                            <div class="form-group fselect">
+                                <select id="tipo-evento" name="tipo-evento" required aria-required="true">
+                                    <option value="" disabled selected></option>
+                                    <option value="boda">Boda</option>
+                                    <option value="audiovisual">Producción Audiovisual</option>
+                                    <option value="corporativo">Evento Corporativo</option>
+                                    <option value="sesion">Sesión Fotográfica</option>
+                                    <option value="fiesta">Fiesta / Cumpleaños</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                                <label for="tipo-evento">Tipo de evento *</label>
+                                <i class="fas fa-chevron-down fselect-arrow" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="fecha" name="fecha" placeholder=" " aria-label="Fecha aproximada del evento">
+                            <label for="fecha">Fecha aproximada</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder=" " required aria-required="true"></textarea>
+                            <label for="mensaje">Cuéntanos sobre tu evento *</label>
+                        </div>
+                        <div id="formMsg" class="form-msg" role="alert" aria-live="polite"></div>
+                        <button type="submit" class="btn-primary btn-block">
+                            <span>Enviar solicitud</span>
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                        <p class="form-legal">
+                            <i class="fas fa-lock" aria-hidden="true"></i>
+                            Tu información es confidencial y no será compartida.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FRIENDZCODE -->
+<section class="fcode-section" aria-label="Desarrollado por FriendzCode">
+    <div class="container">
+        <div class="fcode-inner">
+            <div class="fcode-left">
+                <span class="fcode-label">Desarrollado por</span>
+                <div class="fcode-brand"><span>FRIENDZ</span><span class="fcode-accent">CODE</span></div>
+            </div>
+            <div class="fcode-links">
+                <a href="https://www.instagram.com/friendzcode" target="_blank" rel="noopener" aria-label="Instagram de FriendzCode"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://friendzcode.com"               target="_blank" rel="noopener" aria-label="Sitio web de FriendzCode"><i class="fas fa-globe" aria-hidden="true"></i></a>
+                <a href="https://wa.me/573104889023"            target="_blank" rel="noopener" aria-label="WhatsApp de FriendzCode"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">BODEGA<span class="highlight">17</span></a>
+                <p class="footer-tagline">Donde todo se vuelve realidad</p>
+                <p class="footer-desc">Antigua fábrica reconvertida en el espacio más versátil de Bogotá para bodas, eventos y producciones audiovisuales.</p>
+            </div>
+            <nav class="footer-col" aria-label="Espacios">
+                <h4>Espacios</h4>
+                <ul>
+                    <li><a href="#espacios">Bodega A</a></li>
+                    <li><a href="#espacios">Bodega X</a></li>
+                    <li><a href="#espacios">Sets Temáticos</a></li>
+                    <li><a href="#espacios">Tour Virtual</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Servicios">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="bodas.html">Bodas</a></li>
+                    <li><a href="audiovisual.html">Producción Audiovisual</a></li>
+                    <li><a href="corporativo.html">Eventos Corporativos</a></li>
+                    <li><a href="sesiones.html">Sesiones Fotográficas</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Redes sociales">
+                <h4>Síguenos</h4>
+                <ul>
+                    <li><a href="https://www.instagram.com/bodega17locaciones" target="_blank" rel="noopener">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/company/bodega17"    target="_blank" rel="noopener">LinkedIn</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-col" aria-label="Contacto">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><a href="#contacto">Agendar Visita</a></li>
+                    <li><a href="mailto:info@bodega17.com">info@bodega17.com</a></li>
+                    <li><a href="tel:+573104889023">+57 310 488 9023</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bodega 17. Todos los derechos reservados.</p>
+            <div>
+                <a href="javascript:void(0)">Términos y Condiciones</a>
+                <a href="javascript:void(0)">Política de Privacidad</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/573104889023"
+   class="wa-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contáctanos por WhatsApp"
+   title="Chatea con nosotros en WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+</a>
+
+<!-- =============================================
+     SCRIPTS — Defer garantiza que no bloqueen el render
+     Orden: GSAP → ScrollTrigger → script propio
+============================================= -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js" defer></script>
+
+</body>
+</html>

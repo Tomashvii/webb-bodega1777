@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bodas & Celebraciones | Bodega 17 Bogotá</title>
+    <meta name="description" content="El venue más exclusivo de Bogotá para tu boda. 1500m² industriales convertidos en el escenario perfecto para tu día especial. Bodas únicas en Bodega 17.">
+    <link rel="canonical" href="https://bodega17.com/bodas.html">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Wedding","name":"Bodas en Bodega 17","description":"Venue industrial premium para bodas en Bogotá. 1500m², 15 sets, coordinación completa.","provider":{"@type":"EventVenue","name":"Bodega 17","address":{"@type":"PostalAddress","addressLocality":"Bogotá","addressCountry":"CO"}}}</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+    /* ================================================
+       BODEGA 17 — BODAS.HTML
+       Paleta: Negro #090909 · Verde #8cc63f · Blanco #f0f0f0 · Amarillo #d4e157
+    ================================================ */
+    :root {
+        --green:      #8cc63f;
+        --green-glow: rgba(140,198,63,.3);
+        --green-soft: rgba(140,198,63,.10);
+        --yellow:     #d4e157;
+        --black:      #090909;
+        --black2:     #0f0f0f;
+        --black3:     #181818;
+        --white:      #f0f0f0;
+        --gray:       #888888;
+        --gray-dark:  #444444;
+        --border:     #1e1e1e;
+        --fd: 'Bebas Neue', Impact, sans-serif;
+        --fb: 'Space Grotesk', system-ui, sans-serif;
+        --tr: all 0.3s cubic-bezier(.4,0,.2,1);
+    }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { overflow-x:hidden; scroll-behavior: smooth; }
+    body { font-family:var(--fb); background:var(--black); color:var(--white); line-height:1.65; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+    img  { max-width:100%; height:auto; display:block; }
+    a    { text-decoration:none; color:inherit; transition:var(--tr); }
+    ul   { list-style:none; }
+    .container { max-width:1200px; margin:0 auto; padding:0 24px; }
+    .highlight  { color:var(--green); }
+
+    /* NAVBAR */
+    .navbar { position:fixed; top:0; left:0; width:100%; z-index:1000; padding:18px 0; transition:var(--tr); }
+    .navbar.scrolled { background:rgba(9,9,9,.97); backdrop-filter:blur(14px); padding:12px 0; border-bottom:1px solid var(--border); }
+    .nav-wrapper { display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-family:var(--fd); font-size:1.8rem; letter-spacing:.06em; text-transform:uppercase; }
+    .logo:hover { opacity:.8; }
+    .nav-back {
+        display:inline-flex; align-items:center; gap:8px;
+        font-size:.76rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+        color:rgba(240,240,240,.65); transition:var(--tr);
+    }
+    .nav-back:hover { color:var(--green); gap:12px; }
+    .nav-back i { font-size:.7rem; }
+    .btn-primary-nav {
+        padding:9px 22px; background:var(--green); color:var(--black);
+        font-family:var(--fd); font-size:1rem; letter-spacing:.1em; text-transform:uppercase;
+        border:2px solid var(--green); transition:var(--tr);
+    }
+    .btn-primary-nav:hover { background:var(--yellow); border-color:var(--yellow); }
+
+    /* HERO */
+    .hero {
+        height: 100vh; min-height:640px; position:relative;
+        display:flex; align-items:flex-end; overflow:hidden;
+    }
+    .hero-bg {
+        position:absolute; inset:0;
+        background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=85');
+        background-size:cover; background-position:center;
+        filter:brightness(.45) saturate(.7);
+        will-change:transform;
+    }
+    .hero-overlay {
+        position:absolute; inset:0;
+        background:linear-gradient(180deg, rgba(9,9,9,.2) 0%, rgba(9,9,9,.0) 40%, rgba(9,9,9,.85) 80%, rgba(9,9,9,1) 100%);
+    }
+    .hero-content {
+        position:relative; z-index:2;
+        padding:0 0 80px;
+        width:100%;
+    }
+    .hero-breadcrumb {
+        display:flex; align-items:center; gap:10px;
+        font-size:.7rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase;
+        color:rgba(240,240,240,.45); margin-bottom:20px;
+    }
+    .hero-breadcrumb span { color:var(--green); }
+    .hero-breadcrumb i { font-size:.6rem; }
+    .hero-cat {
+        display:inline-flex; align-items:center; gap:8px;
+        padding:5px 14px; border:1px solid rgba(140,198,63,.4);
+        font-size:.7rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase;
+        color:var(--green); background:rgba(140,198,63,.08); margin-bottom:20px;
+    }
+    .hero-title {
+        font-family:var(--fd);
+        font-size:clamp(3.5rem, 9vw, 8rem);
+        font-weight:400; line-height:.92; letter-spacing:.02em; text-transform:uppercase;
+        margin-bottom:24px;
+    }
+    .hero-title em { display:block; -webkit-text-stroke:2px var(--green); color:transparent; font-style:normal; }
+    .hero-desc { font-size:1rem; color:rgba(240,240,240,.7); max-width:540px; line-height:1.75; margin-bottom:36px; }
+    .hero-cta { display:flex; gap:14px; flex-wrap:wrap; }
+    .btn-primary {
+        display:inline-flex; align-items:center; gap:8px; padding:13px 34px;
+        background:var(--green); color:var(--black); font-family:var(--fd);
+        font-size:1.1rem; letter-spacing:.1em; text-transform:uppercase;
+        border:2px solid var(--green); position:relative; overflow:hidden; cursor:pointer; transition:var(--tr);
+        clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));
+    }
+    .btn-primary::before { content:''; position:absolute; inset:0; background:var(--yellow); transform:translateX(-101%); transition:transform .35s ease; z-index:0; }
+    .btn-primary span, .btn-primary i { position:relative; z-index:1; }
+    .btn-primary:hover::before { transform:translateX(0); }
+    .btn-primary:hover { border-color:var(--yellow); }
+    .btn-secondary {
+        display:inline-flex; align-items:center; gap:8px; padding:13px 34px;
+        background:transparent; color:var(--white); font-family:var(--fd);
+        font-size:1.1rem; letter-spacing:.1em; text-transform:uppercase;
+        border:2px solid rgba(240,240,240,.25); cursor:pointer; transition:var(--tr);
+        clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));
+    }
+    .btn-secondary:hover { border-color:var(--green); color:var(--green); }
+
+    /* STATS BAR */
+    .stats-bar { background:var(--green); }
+    .stats-row { display:grid; grid-template-columns:repeat(4,1fr); }
+    .stat { padding:28px 20px; text-align:center; border-right:1px solid rgba(9,9,9,.2); transition:var(--tr); }
+    .stat:last-child { border-right:none; }
+    .stat:hover { background:var(--yellow); }
+    .stat-n { font-family:var(--fd); font-size:2.8rem; color:var(--black); line-height:1; margin-bottom:4px; }
+    .stat-l { font-size:.65rem; font-weight:700; color:rgba(9,9,9,.65); text-transform:uppercase; letter-spacing:.14em; }
+
+    /* INTRO */
+    .intro-section { padding:110px 0; }
+    .intro-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+    .intro-visual { position:relative; }
+    .intro-img-main {
+        width:100%; height:520px; object-fit:cover;
+        filter:brightness(.88) saturate(.8);
+        transition:transform .9s ease;
+    }
+    .intro-visual:hover .intro-img-main { transform:scale(1.03); }
+    .intro-visual-wrap { overflow:hidden; position:relative; }
+    .intro-visual-wrap::before {
+        content:''; position:absolute; top:0; left:0; width:4px; height:100%;
+        background:linear-gradient(180deg,var(--green),var(--yellow)); z-index:2;
+    }
+    .intro-float {
+        position:absolute; bottom:-28px; right:-28px; width:200px;
+        border:3px solid var(--black); box-shadow:0 16px 40px rgba(0,0,0,.6); z-index:2; overflow:hidden;
+    }
+    .intro-float img { width:100%; height:140px; object-fit:cover; filter:brightness(.85); }
+    .intro-badge {
+        position:absolute; top:20px; right:20px; z-index:2;
+        background:var(--green); padding:14px 18px; text-align:center;
+        box-shadow:0 8px 24px rgba(140,198,63,.4);
+    }
+    .intro-badge strong { display:block; font-family:var(--fd); font-size:2.2rem; color:var(--black); line-height:1; }
+    .intro-badge span { font-size:.6rem; font-weight:700; color:rgba(9,9,9,.7); text-transform:uppercase; letter-spacing:.1em; }
+
+    .eyebrow { display:block; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--green); margin-bottom:12px; }
+    .section-title { font-family:var(--fd); font-size:clamp(2.4rem,5vw,4rem); font-weight:400; line-height:.95; letter-spacing:.04em; text-transform:uppercase; margin-bottom:20px; }
+    .intro-lead { font-size:1rem; color:var(--white); line-height:1.78; margin-bottom:14px; }
+    .intro-body { font-size:.9rem; color:var(--gray); line-height:1.8; margin-bottom:28px; }
+    .feature-list { display:flex; flex-direction:column; gap:12px; margin-bottom:32px; padding:20px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+    .feature-item { display:flex; align-items:flex-start; gap:12px; }
+    .feature-icon { width:34px; height:34px; min-width:34px; background:var(--green-soft); border-left:2px solid var(--green); display:flex; align-items:center; justify-content:center; color:var(--green); font-size:.85rem; }
+    .feature-item strong { display:block; font-size:.86rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--white); margin-bottom:2px; }
+    .feature-item span { font-size:.82rem; color:var(--gray); line-height:1.45; }
+
+    /* PAQUETES */
+    .paquetes-section { padding:110px 0; background:var(--black2); }
+    .section-header { text-align:center; margin-bottom:60px; }
+    .section-subtitle { font-size:.76rem; color:var(--gray); text-transform:uppercase; letter-spacing:.18em; }
+    .paquetes-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; }
+    .paquete-card {
+        background:var(--black3); padding:40px 32px;
+        border:1px solid var(--border); border-top:3px solid transparent;
+        transition:var(--tr); position:relative; overflow:hidden;
+    }
+    .paquete-card::before {
+        content:''; position:absolute; inset:0;
+        background:radial-gradient(ellipse at 50% 0%,rgba(140,198,63,.05) 0%,transparent 70%);
+        opacity:0; transition:opacity .4s ease;
+    }
+    .paquete-card:hover::before { opacity:1; }
+    .paquete-card:hover { border-top-color:var(--green); transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,.4); }
+    .paquete-card.featured { border-top-color:var(--green); background:linear-gradient(160deg,var(--black3) 0%,rgba(140,198,63,.04) 100%); }
+    .paquete-badge {
+        display:inline-flex; align-items:center; gap:6px; padding:4px 12px; margin-bottom:20px;
+        background:rgba(140,198,63,.12); border:1px solid rgba(140,198,63,.3);
+        font-size:.65rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--green);
+    }
+    .featured .paquete-badge { background:var(--green); color:var(--black); border-color:var(--green); }
+    .paquete-name { font-family:var(--fd); font-size:2rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:10px; }
+    .paquete-desc { font-size:.86rem; color:var(--gray); line-height:1.65; margin-bottom:28px; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    .paquete-features { display:flex; flex-direction:column; gap:10px; margin-bottom:32px; }
+    .paquete-features li { display:flex; align-items:flex-start; gap:10px; font-size:.84rem; color:var(--gray); }
+    .paquete-features i { color:var(--green); font-size:.72rem; margin-top:4px; flex-shrink:0; }
+    .paquete-cta { display:block; text-align:center; padding:12px 24px; background:transparent; border:1px solid var(--border); font-family:var(--fd); font-size:1rem; letter-spacing:.1em; text-transform:uppercase; color:var(--white); transition:var(--tr); cursor:pointer; }
+    .paquete-cta:hover { border-color:var(--green); color:var(--green); background:var(--green-soft); }
+    .featured .paquete-cta { background:var(--green); color:var(--black); border-color:var(--green); }
+    .featured .paquete-cta:hover { background:var(--yellow); border-color:var(--yellow); }
+
+    /* GALERÍA MOSAICO */
+    .galeria-section { padding:110px 0; background:var(--black); }
+    .mosaic {
+        display:grid;
+        grid-template-columns:repeat(12, 1fr);
+        grid-template-rows:repeat(2, 280px);
+        gap:3px; margin-top:60px;
+    }
+    .mosaic-item { overflow:hidden; position:relative; cursor:pointer; }
+    .mosaic-item img { width:100%; height:100%; object-fit:cover; filter:brightness(.78) saturate(.72); transition:transform .8s ease, filter .5s ease; }
+    .mosaic-item:hover img { transform:scale(1.07); filter:brightness(1) saturate(1); }
+    .mosaic-item:hover { box-shadow:0 0 0 2px var(--green); }
+    .m1 { grid-column: span 5; grid-row: span 2; }
+    .m2 { grid-column: span 4; grid-row: span 1; }
+    .m3 { grid-column: span 3; grid-row: span 1; }
+    .m4 { grid-column: span 3; grid-row: span 1; }
+    .m5 { grid-column: span 4; grid-row: span 1; }
+
+    /* PROCESO */
+    .proceso-section { padding:110px 0; background:var(--black2); }
+    .proceso-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; margin-top:60px; }
+    .paso {
+        padding:36px 28px; background:var(--black3); border:1px solid var(--border);
+        border-top:3px solid transparent; position:relative; transition:var(--tr);
+    }
+    .paso:hover { border-top-color:var(--green); }
+    .paso-num {
+        font-family:var(--fd); font-size:5rem; color:rgba(140,198,63,.08);
+        line-height:1; margin-bottom:16px; letter-spacing:.02em;
+        transition:var(--tr);
+    }
+    .paso:hover .paso-num { color:rgba(140,198,63,.14); }
+    .paso-icon { color:var(--green); font-size:1.4rem; margin-bottom:14px; }
+    .paso h3 { font-family:var(--fd); font-size:1.3rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:10px; }
+    .paso p { font-size:.86rem; color:var(--gray); line-height:1.65; }
+    .paso-arrow {
+        position:absolute; right:-1px; top:50%; transform:translateY(-50%);
+        width:20px; height:40px; background:var(--green);
+        clip-path:polygon(0 0,100% 50%,0 100%);
+        display:flex; align-items:center; justify-content:center;
+    }
+    .paso:last-child .paso-arrow { display:none; }
+
+    /* TESTIMONIAL DESTACADO */
+    .testi-section { padding:110px 0; background:var(--black); }
+    .testi-featured {
+        max-width:860px; margin:60px auto 0; padding:52px;
+        background:var(--black2); border:1px solid var(--border); border-left:4px solid var(--green);
+        position:relative;
+    }
+    .testi-featured::before {
+        content:'\201C'; font-family:var(--fd); font-size:10rem; color:var(--green);
+        opacity:.08; position:absolute; top:-20px; left:30px; line-height:1;
+    }
+    .testi-text { font-size:1.15rem; color:var(--white); line-height:1.78; font-style:italic; margin-bottom:28px; position:relative; z-index:1; }
+    .testi-author-info { display:flex; align-items:center; gap:16px; }
+    .testi-avatar {
+        width:52px; height:52px; background:var(--green); border-radius:0;
+        display:flex; align-items:center; justify-content:center; font-family:var(--fd); font-size:1.4rem; color:var(--black);
+        clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);
+    }
+    .testi-author-info strong { display:block; font-size:.9rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; }
+    .testi-author-info span { font-size:.78rem; color:var(--green); font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
+    .testi-stars { display:flex; gap:4px; margin-bottom:16px; }
+    .testi-stars i { color:var(--yellow); font-size:.9rem; }
+
+    /* CTA FINAL */
+    .cta-section { padding:110px 0; background:var(--black2); }
+    .cta-inner {
+        text-align:center; padding:80px 40px;
+        border:1px solid var(--border); border-top:3px solid var(--green);
+        background:radial-gradient(ellipse at 50% 0%,rgba(140,198,63,.06) 0%,transparent 60%);
+        position:relative; overflow:hidden;
+    }
+    .cta-inner::after {
+        content:'BODEGA17'; font-family:var(--fd); font-size:14rem; color:rgba(140,198,63,.03);
+        position:absolute; bottom:-40px; left:50%; transform:translateX(-50%); white-space:nowrap; pointer-events:none; letter-spacing:.1em;
+    }
+    .cta-eyebrow { display:block; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+    .cta-title { font-family:var(--fd); font-size:clamp(2.8rem,6vw,5.5rem); font-weight:400; line-height:.92; text-transform:uppercase; margin-bottom:20px; }
+    .cta-sub { font-size:.9rem; color:var(--gray); margin-bottom:40px; max-width:480px; margin-left:auto; margin-right:auto; }
+    .cta-buttons { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; position:relative; z-index:1; }
+
+    /* FOOTER MINI */
+    .footer-mini {
+        background:var(--black2); padding:28px 0;
+        border-top:3px solid var(--green);
+    }
+    .footer-mini-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+    .footer-logo { font-family:var(--fd); font-size:1.6rem; letter-spacing:.06em; text-transform:uppercase; }
+    .footer-links { display:flex; gap:24px; }
+    .footer-links a { font-size:.78rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray); transition:var(--tr); }
+    .footer-links a:hover { color:var(--green); }
+    .footer-copy { font-size:.76rem; color:var(--gray-dark); }
+
+    /* WA FLOAT */
+    .wa-float {
+        position:fixed; bottom:32px; right:32px; width:54px; height:54px;
+        background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center;
+        font-size:1.7rem; box-shadow:0 4px 20px rgba(37,211,102,.45); z-index:999;
+        animation:waPulse 2.4s ease-in-out infinite; transition:transform .2s ease;
+    }
+    .wa-float:hover { transform:scale(1.1); }
+    @keyframes waPulse {
+        0%,100% { box-shadow:0 4px 20px rgba(37,211,102,.45); }
+        50%     { box-shadow:0 6px 30px rgba(37,211,102,.7); }
+    }
+
+    /* SCROLL LINE */
+    .scroll-hint { position:absolute; bottom:32px; right:40px; z-index:2; display:flex; flex-direction:column; align-items:center; gap:8px; }
+    .scroll-hint span { font-size:.64rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:rgba(240,240,240,.35); writing-mode:vertical-rl; }
+    .scroll-hint::after { content:''; display:block; width:1px; height:48px; background:var(--green); opacity:.5; animation:scrollAnim 2.2s ease-in-out infinite; }
+    @keyframes scrollAnim { 0%{transform:translateY(-10px);opacity:0} 50%{opacity:1} 100%{transform:translateY(10px);opacity:0} }
+
+    /* REVEAL ANIMATION */
+    .reveal { opacity:0; transform:translateY(36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .reveal-left  { opacity:0; transform:translateX(-36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal-left.visible { opacity:1; transform:translateX(0); }
+    .reveal-right { opacity:0; transform:translateX(36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal-right.visible { opacity:1; transform:translateX(0); }
+
+    /* RESPONSIVE */
+    @media(max-width:960px) {
+        .intro-grid { grid-template-columns:1fr; gap:52px; }
+        .intro-float { display:none; }
+        .paquetes-grid { grid-template-columns:1fr; gap:3px; }
+        .proceso-grid { grid-template-columns:repeat(2,1fr); }
+        .paso-arrow { display:none; }
+        .mosaic { grid-template-columns:repeat(2,1fr); grid-template-rows:auto; }
+        .m1,.m2,.m3,.m4,.m5 { grid-column:span 1; grid-row:span 1; height:240px; }
+        .stats-row { grid-template-columns:repeat(2,1fr); }
+        .stat { border-right:none; border-bottom:1px solid rgba(9,9,9,.2); }
+    }
+    @media(max-width:768px) {
+        .hero-content { padding:0 0 60px; }
+        .nav-back span { display:none; }
+        .hero-cta { flex-direction:column; align-items:flex-start; }
+        .proceso-grid { grid-template-columns:1fr; }
+        .testi-featured { padding:32px 24px; }
+        .cta-inner { padding:52px 24px; }
+        .footer-mini-inner { flex-direction:column; text-align:center; }
+    }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">BODEGA<span class="highlight">17</span></a>
+            <a href="index.html" class="nav-back"><i class="fas fa-arrow-left"></i><span>Volver al inicio</span></a>
+            <a href="#contacto" class="btn-primary-nav">Agenda tu visita</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <div class="container">
+            <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Inicio</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Bodas &amp; Celebraciones</span>
+            </nav>
+            <div class="hero-cat"><i class="fas fa-heart"></i> Bodas &amp; Celebraciones</div>
+            <h1 class="hero-title">
+                Tu Día<br>
+                <em>Perfecto</em>
+            </h1>
+            <p class="hero-desc">
+                1500m² de espacio industrial convertido en el escenario más exclusivo de Bogotá. Cada boda es una historia única que merece un lienzo único.
+            </p>
+            <div class="hero-cta">
+                <a href="#contacto" class="btn-primary"><span>Consultar disponibilidad</span><i class="fas fa-calendar-heart"></i></a>
+                <a href="#paquetes" class="btn-secondary">Ver paquetes <i class="fas fa-arrow-down"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span>scroll</span></div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+    <div class="stats-row">
+        <div class="stat"><div class="stat-n">200+</div><div class="stat-l">Bodas realizadas</div></div>
+        <div class="stat"><div class="stat-n">1500m²</div><div class="stat-l">De espacio</div></div>
+        <div class="stat"><div class="stat-n">15</div><div class="stat-l">Sets disponibles</div></div>
+        <div class="stat"><div class="stat-n">10+</div><div class="stat-l">Años de experiencia</div></div>
+    </div>
+</div>
+
+<!-- INTRO / ABOUT -->
+<section class="intro-section" id="about">
+    <div class="container">
+        <div class="intro-grid">
+            <div class="intro-visual reveal-left">
+                <div class="intro-visual-wrap">
+                    <img class="intro-img-main"
+                         src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=85"
+                         alt="Boda celebrada en Bodega 17 Bogotá — decoración floral sobre fondo industrial">
+                </div>
+                <div class="intro-float">
+                    <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=400&q=80"
+                         alt="Detalle de decoración de boda en Bodega 17" loading="lazy">
+                </div>
+                <div class="intro-badge">
+                    <strong>500+</strong>
+                    <span>Eventos<br>exitosos</span>
+                </div>
+            </div>
+            <div class="reveal-right">
+                <span class="eyebrow">El venue de tus sueños</span>
+                <h2 class="section-title">Donde el amor <span class="highlight">encuentra su escenario</span></h2>
+                <p class="intro-lead">Bodega 17 transforma su arquitectura industrial en el telón de fondo perfecto para la celebración más importante de tu vida.</p>
+                <p class="intro-body">Techos de 8 metros, vigas de acero expuestas y la calidez de la luz natural crean una atmósfera única que ningún salón convencional puede replicar. Cada detalle es pensado para que tú y tus invitados vivan una experiencia completamente distinta.</p>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-users"></i></div>
+                        <div><strong>Hasta 400 invitados</strong><span>Configuraciones flexibles para bodas íntimas o celebraciones masivas</span></div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-paint-brush"></i></div>
+                        <div><strong>Ambientación personalizada</strong><span>15 sets temáticos que se adaptan a cualquier estilo o visión</span></div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-star"></i></div>
+                        <div><strong>Coordinación integral</strong><span>Un equipo dedicado desde la visita previa hasta el último baile</span></div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-parking"></i></div>
+                        <div><strong>Parqueadero VIP</strong><span>Acceso exclusivo y seguro para ti y tus invitados</span></div>
+                    </div>
+                </div>
+                <a href="#contacto" class="btn-primary"><span>Agendar visita gratuita</span><i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PAQUETES -->
+<section class="paquetes-section" id="paquetes">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Lo que ofrecemos</span>
+            <h2 class="section-title">Nuestros <span class="highlight">Paquetes</span></h2>
+            <p class="section-subtitle">Soluciones para cada tipo de celebración</p>
+        </div>
+        <div class="paquetes-grid">
+            <div class="paquete-card reveal">
+                <div class="paquete-badge"><i class="fas fa-seedling"></i> Esencial</div>
+                <h3 class="paquete-name">Ceremonia</h3>
+                <p class="paquete-desc">El espacio industrial en su máxima expresión. Ideal para parejas que traen su propio equipo de producción y decoración.</p>
+                <ul class="paquete-features">
+                    <li><i class="fas fa-check"></i> Uso del espacio por 8 horas</li>
+                    <li><i class="fas fa-check"></i> Iluminación básica incluida</li>
+                    <li><i class="fas fa-check"></i> Parqueadero para 80 vehículos</li>
+                    <li><i class="fas fa-check"></i> Coordinador en sitio</li>
+                    <li><i class="fas fa-check"></i> Montaje y desmontaje</li>
+                    <li><i class="fas fa-check"></i> Acceso a vestuarios</li>
+                </ul>
+                <a href="#contacto" class="paquete-cta">Consultar precio</a>
+            </div>
+            <div class="paquete-card featured reveal">
+                <div class="paquete-badge"><i class="fas fa-crown"></i> Más popular</div>
+                <h3 class="paquete-name">Celebración</h3>
+                <p class="paquete-desc">La experiencia completa para la boda de tus sueños. Incluye todo lo que necesitas para una celebración memorable sin preocupaciones.</p>
+                <ul class="paquete-features">
+                    <li><i class="fas fa-check"></i> Uso del espacio por 12 horas</li>
+                    <li><i class="fas fa-check"></i> Iluminación programable LED</li>
+                    <li><i class="fas fa-check"></i> Sistema de sonido profesional</li>
+                    <li><i class="fas fa-check"></i> Coordinador y asistente dedicados</li>
+                    <li><i class="fas fa-check"></i> Decoración floral básica incluida</li>
+                    <li><i class="fas fa-check"></i> Barra de bebidas 4 horas</li>
+                    <li><i class="fas fa-check"></i> Acceso a todos los sets</li>
+                    <li><i class="fas fa-check"></i> Parqueadero VIP ilimitado</li>
+                </ul>
+                <a href="#contacto" class="paquete-cta">Consultar precio</a>
+            </div>
+            <div class="paquete-card reveal">
+                <div class="paquete-badge"><i class="fas fa-gem"></i> Premium</div>
+                <h3 class="paquete-name">Gran Boda</h3>
+                <p class="paquete-desc">Acceso total a Bodega 17 durante 24 horas. Servicio white-glove con equipo de producción dedicado y planificación completa del evento.</p>
+                <ul class="paquete-features">
+                    <li><i class="fas fa-check"></i> Acceso exclusivo 24 horas</li>
+                    <li><i class="fas fa-check"></i> Producción audiovisual completa</li>
+                    <li><i class="fas fa-check"></i> Wedding planner dedicada</li>
+                    <li><i class="fas fa-check"></i> Decoración premium personalizada</li>
+                    <li><i class="fas fa-check"></i> Servicio de catering coordinado</li>
+                    <li><i class="fas fa-check"></i> Fotógrafo y videógrafo aliados</li>
+                    <li><i class="fas fa-check"></i> Hospedaje para novios incluido</li>
+                    <li><i class="fas fa-check"></i> Soporte técnico 24/7</li>
+                </ul>
+                <a href="#contacto" class="paquete-cta">Consultar precio</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALERÍA MOSAICO -->
+<section class="galeria-section" id="galeria">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Momentos reales</span>
+            <h2 class="section-title">Bodas en <span class="highlight">Bodega 17</span></h2>
+            <p class="section-subtitle">Cada boda deja su marca en nuestros espacios</p>
+        </div>
+        <div class="mosaic">
+            <div class="mosaic-item m1">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Boda con decoración floral en Bodega 17" loading="lazy">
+            </div>
+            <div class="mosaic-item m2">
+                <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80" alt="Ceremonia de matrimonio en espacio industrial Bogotá" loading="lazy">
+            </div>
+            <div class="mosaic-item m3">
+                <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80" alt="Recepción de boda en Bodega 17" loading="lazy">
+            </div>
+            <div class="mosaic-item m4">
+                <img src="https://images.unsplash.com/photo-1470219556762-1771e7f9427d?w=600&q=80" alt="Detalle de mesa de boda en venue industrial" loading="lazy">
+            </div>
+            <div class="mosaic-item m5">
+                <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&q=80" alt="Baile de novios en Bodega 17 Bogotá" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESO -->
+<section class="proceso-section" id="proceso">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Así trabajamos</span>
+            <h2 class="section-title">El camino a tu <span class="highlight">boda perfecta</span></h2>
+            <p class="section-subtitle">Cuatro pasos para hacerlo realidad</p>
+        </div>
+        <div class="proceso-grid">
+            <div class="paso reveal">
+                <div class="paso-num">01</div>
+                <div class="paso-icon"><i class="fas fa-calendar-check"></i></div>
+                <h3>Visita</h3>
+                <p>Agenda una visita gratuita para conocer el espacio y enamorarte de cada rincón con tu pareja.</p>
+                <div class="paso-arrow"></div>
+            </div>
+            <div class="paso reveal">
+                <div class="paso-num">02</div>
+                <div class="paso-icon"><i class="fas fa-pencil-ruler"></i></div>
+                <h3>Diseño</h3>
+                <p>Con nuestra coordinadora creamos el concepto visual de tu boda: colores, sets, ambientación y flujo del evento.</p>
+                <div class="paso-arrow"></div>
+            </div>
+            <div class="paso reveal">
+                <div class="paso-num">03</div>
+                <div class="paso-icon"><i class="fas fa-tools"></i></div>
+                <h3>Montaje</h3>
+                <p>Nuestro equipo transforma el espacio con 24 horas de anticipación para que todo esté impecable en tu gran día.</p>
+                <div class="paso-arrow"></div>
+            </div>
+            <div class="paso reveal">
+                <div class="paso-num">04</div>
+                <div class="paso-icon"><i class="fas fa-heart"></i></div>
+                <h3>Tu día</h3>
+                <p>Disfruta cada momento. Nosotros nos encargamos de que todo funcione perfecto desde la primera vela hasta el último abrazo.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIO DESTACADO -->
+<section class="testi-section">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Lo que dicen nuestras parejas</span>
+            <h2 class="section-title">Historias de <span class="highlight">amor real</span></h2>
+        </div>
+        <div class="testi-featured reveal">
+            <div class="testi-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testi-text">"Cuando vimos Bodega 17 por primera vez, supimos que era el lugar. Nunca imaginamos que un espacio industrial pudiera sentirse tan cálido, tan mágico. Nuestros 280 invitados todavía hablan de lo increíble que fue. El equipo de coordinación fue impecable; pudimos disfrutar completamente nuestro día sin preocuparnos por nada."</p>
+            <div class="testi-author-info">
+                <div class="testi-avatar">M</div>
+                <div>
+                    <strong>Marcela &amp; Sebastián</strong>
+                    <span>Boda — Octubre 2024</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA + CONTACTO -->
+<section class="cta-section" id="contacto">
+    <div class="container">
+        <div class="cta-inner reveal">
+            <span class="cta-eyebrow">¿Lista para empezar?</span>
+            <h2 class="cta-title">Hagamos realidad<br><span class="highlight">tu boda</span></h2>
+            <p class="cta-sub">Agenda una visita gratuita o escríbenos por WhatsApp. Te respondemos en menos de 24 horas.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/573104889023?text=Hola%20Bodega%2017!%20Me%20interesa%20informaci%C3%B3n%20sobre%20bodas."
+                   target="_blank" rel="noopener" class="btn-primary">
+                    <span>WhatsApp directo</span><i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="index.html#contacto" class="btn-secondary">Formulario de contacto <i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER MINI -->
+<footer class="footer-mini">
+    <div class="container">
+        <div class="footer-mini-inner">
+            <a href="index.html" class="footer-logo">BODEGA<span class="highlight">17</span></a>
+            <nav class="footer-links" aria-label="Otras páginas">
+                <a href="audiovisual.html">Audiovisual</a>
+                <a href="corporativo.html">Corporativo</a>
+                <a href="sesiones.html">Sesiones</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+            <p class="footer-copy">&copy; 2026 Bodega 17 · Bogotá</p>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/573104889023" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+// ================================================
+// BODAS.HTML — JAVASCRIPT INLINE
+// ================================================
+
+// Navbar scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+// Hero parallax
+const heroBg = document.getElementById('heroBg');
+window.addEventListener('scroll', () => {
+    if (heroBg) heroBg.style.transform = `translateY(${window.scrollY * 0.22}px)`;
+}, { passive: true });
+
+// Reveal on scroll — IntersectionObserver
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const revealIO  = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        // Delay escalonado para hijos de un mismo padre
+        const siblings = Array.from(e.target.parentElement.querySelectorAll('.reveal, .reveal-left, .reveal-right'));
+        const idx = siblings.indexOf(e.target);
+        setTimeout(() => e.target.classList.add('visible'), idx * 80);
+        revealIO.unobserve(e.target);
+    });
+}, { threshold: 0.12, rootMargin: '-40px 0px' });
+
+revealEls.forEach(el => {
+    // No ocultar si ya está visible al cargar
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight) {
+        el.classList.add('visible');
+    } else {
+        revealIO.observe(el);
+    }
+});
+
+// Stats counter
+const stats = document.querySelectorAll('.stat-n');
+let statsDone = false;
+const statsIO = new IntersectionObserver((entries) => {
+    if (statsDone) return;
+    entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        statsDone = true;
+        statsIO.disconnect();
+        stats.forEach(el => {
+            const txt    = el.textContent.trim();
+            const plus   = txt.includes('+');
+            const m2     = txt.includes('m²');
+            if (txt.includes('/')) return;
+            const target = parseInt(txt.replace(/[^0-9]/g, ''));
+            if (!target) return;
+            let cur = 0;
+            const step = target / 60;
+            const id = setInterval(() => {
+                cur += step;
+                if (cur >= target) { cur = target; clearInterval(id); }
+                el.textContent = Math.ceil(cur) + (plus ? '+' : '') + (m2 ? 'm²' : '');
+            }, 28);
+        });
+    });
+}, { threshold: 0.5 });
+const statsBar = document.querySelector('.stats-bar');
+if (statsBar) statsIO.observe(statsBar);
+
+// Smooth scroll para anclas internas
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+        const offset = navbar.getBoundingClientRect().height + 8;
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.pageYOffset - offset, behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>

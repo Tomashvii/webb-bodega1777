@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos Corporativos | Bodega 17 Bogotá</title>
+    <meta name="description" content="Venue industrial premium para lanzamientos, conferencias, activaciones de marca y team building en Bogotá. Bodega 17 — el espacio corporativo más versátil.">
+    <link rel="canonical" href="https://bodega17.com/corporativo.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+    :root {
+        --green:      #8cc63f;
+        --green-glow: rgba(140,198,63,.3);
+        --green-soft: rgba(140,198,63,.10);
+        --yellow:     #d4e157;
+        --black:      #090909;
+        --black2:     #0f0f0f;
+        --black3:     #181818;
+        --white:      #f0f0f0;
+        --gray:       #888888;
+        --gray-dark:  #444444;
+        --border:     #1e1e1e;
+        --fd: 'Bebas Neue', Impact, sans-serif;
+        --fb: 'Space Grotesk', system-ui, sans-serif;
+        --tr: all 0.3s cubic-bezier(.4,0,.2,1);
+    }
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { overflow-x:hidden; scroll-behavior:smooth; }
+    body { font-family:var(--fb); background:var(--black); color:var(--white); line-height:1.65; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+    img  { max-width:100%; height:auto; display:block; }
+    a    { text-decoration:none; color:inherit; transition:var(--tr); }
+    ul   { list-style:none; }
+    .container { max-width:1200px; margin:0 auto; padding:0 24px; }
+    .highlight  { color:var(--green); }
+
+    /* NAVBAR */
+    .navbar { position:fixed; top:0; left:0; width:100%; z-index:1000; padding:18px 0; transition:var(--tr); }
+    .navbar.scrolled { background:rgba(9,9,9,.97); backdrop-filter:blur(14px); padding:12px 0; border-bottom:1px solid var(--border); }
+    .nav-wrapper { display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-family:var(--fd); font-size:1.8rem; letter-spacing:.06em; text-transform:uppercase; }
+    .nav-back { display:inline-flex; align-items:center; gap:8px; font-size:.76rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:rgba(240,240,240,.65); transition:var(--tr); }
+    .nav-back:hover { color:var(--green); }
+    .btn-primary-nav { padding:9px 22px; background:var(--green); color:var(--black); font-family:var(--fd); font-size:1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid var(--green); transition:var(--tr); }
+    .btn-primary-nav:hover { background:var(--yellow); border-color:var(--yellow); }
+
+    /* HERO — split layout */
+    .hero { height:100vh; min-height:640px; position:relative; display:flex; align-items:center; overflow:hidden; }
+    .hero-bg {
+        position:absolute; inset:0;
+        background-image: url('https://images.unsplash.com/photo-1511578314322-379afb476865?w=1600&q=85');
+        background-size:cover; background-position:center 40%;
+        filter:brightness(.3) saturate(.5);
+        will-change:transform;
+    }
+    .hero-overlay {
+        position:absolute; inset:0;
+        background:linear-gradient(135deg, rgba(9,9,9,.95) 0%, rgba(9,9,9,.7) 50%, rgba(9,9,9,.3) 100%);
+    }
+    /* Acento diagonal */
+    .hero-accent {
+        position:absolute; right:0; top:0; bottom:0; width:45%;
+        background:linear-gradient(to bottom left, rgba(140,198,63,.04) 0%, transparent 60%);
+        border-left:1px solid rgba(140,198,63,.08);
+        pointer-events:none;
+    }
+    .hero-content { position:relative; z-index:2; width:100%; }
+    .hero-breadcrumb { display:flex; align-items:center; gap:10px; font-size:.7rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:rgba(240,240,240,.4); margin-bottom:20px; }
+    .hero-breadcrumb span { color:var(--green); }
+    .hero-breadcrumb i { font-size:.6rem; }
+    .hero-cat { display:inline-flex; align-items:center; gap:8px; padding:5px 14px; border:1px solid rgba(140,198,63,.4); font-size:.7rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--green); background:rgba(140,198,63,.08); margin-bottom:20px; }
+    .hero-title { font-family:var(--fd); font-size:clamp(3.2rem,8vw,7.5rem); font-weight:400; line-height:.9; letter-spacing:.02em; text-transform:uppercase; margin-bottom:24px; max-width:700px; }
+    .hero-title em { display:block; -webkit-text-stroke:2px var(--green); color:transparent; font-style:normal; }
+    .hero-desc { font-size:1rem; color:rgba(240,240,240,.68); max-width:480px; line-height:1.75; margin-bottom:36px; }
+    .hero-cta { display:flex; gap:14px; flex-wrap:wrap; }
+    .btn-primary { display:inline-flex; align-items:center; gap:8px; padding:13px 34px; background:var(--green); color:var(--black); font-family:var(--fd); font-size:1.1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid var(--green); position:relative; overflow:hidden; cursor:pointer; transition:var(--tr); clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px)); }
+    .btn-primary::before { content:''; position:absolute; inset:0; background:var(--yellow); transform:translateX(-101%); transition:transform .35s ease; z-index:0; }
+    .btn-primary span, .btn-primary i { position:relative; z-index:1; }
+    .btn-primary:hover::before { transform:translateX(0); }
+    .btn-primary:hover { border-color:var(--yellow); }
+    .btn-secondary { display:inline-flex; align-items:center; gap:8px; padding:13px 34px; background:transparent; color:var(--white); font-family:var(--fd); font-size:1.1rem; letter-spacing:.1em; text-transform:uppercase; border:2px solid rgba(240,240,240,.25); cursor:pointer; transition:var(--tr); clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px)); }
+    .btn-secondary:hover { border-color:var(--green); color:var(--green); }
+
+    /* STATS */
+    .stats-bar { background:var(--green); }
+    .stats-row { display:grid; grid-template-columns:repeat(4,1fr); }
+    .stat { padding:28px 20px; text-align:center; border-right:1px solid rgba(9,9,9,.2); transition:var(--tr); }
+    .stat:last-child { border-right:none; }
+    .stat:hover { background:var(--yellow); }
+    .stat-n { font-family:var(--fd); font-size:2.8rem; color:var(--black); line-height:1; margin-bottom:4px; }
+    .stat-l { font-size:.65rem; font-weight:700; color:rgba(9,9,9,.65); text-transform:uppercase; letter-spacing:.14em; }
+
+    /* TIPOS DE EVENTO */
+    .tipos-section { padding:110px 0; background:var(--black2); }
+    .section-header { text-align:center; margin-bottom:60px; }
+    .eyebrow { display:block; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--green); margin-bottom:12px; }
+    .section-title { font-family:var(--fd); font-size:clamp(2.4rem,5vw,4rem); font-weight:400; line-height:.95; letter-spacing:.04em; text-transform:uppercase; margin-bottom:16px; }
+    .section-subtitle { font-size:.76rem; color:var(--gray); text-transform:uppercase; letter-spacing:.18em; }
+    .tipos-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; }
+    .tipo-card {
+        background:var(--black3); padding:36px 24px; border:1px solid var(--border);
+        border-bottom:3px solid transparent; transition:var(--tr); text-align:center;
+    }
+    .tipo-card:hover { border-bottom-color:var(--green); transform:translateY(-4px); box-shadow:0 12px 32px rgba(0,0,0,.4); }
+    .tipo-icon { width:56px; height:56px; background:var(--green-soft); border:1px solid rgba(140,198,63,.2); display:flex; align-items:center; justify-content:center; margin:0 auto 18px; color:var(--green); font-size:1.4rem; transition:var(--tr); }
+    .tipo-card:hover .tipo-icon { background:var(--green); color:var(--black); }
+    .tipo-card h3 { font-family:var(--fd); font-size:1.3rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:10px; }
+    .tipo-card p { font-size:.84rem; color:var(--gray); line-height:1.6; }
+
+    /* CAPACIDADES */
+    .capacidades-section { padding:110px 0; background:var(--black); }
+    .cap-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+    .cap-visual { position:relative; }
+    .cap-img-wrap { overflow:hidden; position:relative; }
+    .cap-img-wrap::before { content:''; position:absolute; top:0; right:0; width:4px; height:100%; background:linear-gradient(180deg,var(--yellow),var(--green)); z-index:2; }
+    .cap-img-wrap img { width:100%; height:500px; object-fit:cover; filter:brightness(.82) saturate(.7); transition:transform .9s ease; }
+    .cap-visual:hover .cap-img-wrap img { transform:scale(1.03); }
+    .cap-data {
+        position:absolute; bottom:-24px; left:-24px;
+        background:var(--black3); border:1px solid var(--border); border-top:3px solid var(--yellow);
+        padding:24px 28px; z-index:2; min-width:200px;
+    }
+    .cap-data strong { font-family:var(--fd); font-size:3rem; color:var(--yellow); display:block; line-height:1; }
+    .cap-data span { font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--gray); }
+
+    .cap-text { padding:10px 0; }
+    .cap-text .eyebrow { margin-bottom:12px; }
+    .cap-lead { font-size:1rem; color:var(--white); line-height:1.78; margin-bottom:14px; }
+    .cap-body { font-size:.9rem; color:var(--gray); line-height:1.8; margin-bottom:28px; }
+    .configs-list { display:flex; flex-direction:column; gap:0; border:1px solid var(--border); margin-bottom:32px; }
+    .config-item { display:flex; align-items:center; justify-content:space-between; padding:14px 18px; border-bottom:1px solid var(--border); transition:var(--tr); }
+    .config-item:last-child { border-bottom:none; }
+    .config-item:hover { background:var(--green-soft); }
+    .config-name { display:flex; align-items:center; gap:12px; font-size:.86rem; font-weight:600; }
+    .config-name i { color:var(--green); width:16px; text-align:center; }
+    .config-cap { font-family:var(--fd); font-size:1.4rem; color:var(--green); letter-spacing:.04em; }
+
+    /* SERVICIOS ADICIONALES */
+    .servicios-section { padding:110px 0; background:var(--black2); }
+    .servicios-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; margin-top:60px; }
+    .servicio-item { padding:32px 28px; background:var(--black3); border:1px solid var(--border); border-left:3px solid transparent; transition:var(--tr); }
+    .servicio-item:hover { border-left-color:var(--green); background:linear-gradient(90deg,rgba(140,198,63,.03),var(--black3)); }
+    .servicio-item i { font-size:1.5rem; color:var(--green); margin-bottom:14px; display:block; }
+    .servicio-item h3 { font-family:var(--fd); font-size:1.3rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:8px; }
+    .servicio-item p { font-size:.84rem; color:var(--gray); line-height:1.6; }
+
+    /* GALERÍA HORIZONTAL */
+    .galeria-section { padding:110px 0 0; background:var(--black); }
+    .galeria-track-wrap { overflow-x:auto; scrollbar-width:none; margin-top:52px; }
+    .galeria-track-wrap::-webkit-scrollbar { display:none; }
+    .galeria-track { display:flex; gap:3px; width:max-content; padding-bottom:2px; }
+    .galeria-item { width:360px; height:280px; overflow:hidden; flex-shrink:0; cursor:pointer; position:relative; }
+    .galeria-item img { width:100%; height:100%; object-fit:cover; filter:brightness(.75) saturate(.65); transition:transform .7s ease, filter .4s ease; }
+    .galeria-item:hover img { transform:scale(1.07); filter:brightness(1) saturate(1); }
+    .galeria-item:hover { box-shadow:0 0 0 2px var(--green); }
+
+    /* CTA FINAL */
+    .cta-section { padding:110px 0; background:var(--black2); }
+    .cta-inner { text-align:center; padding:80px 40px; border:1px solid var(--border); border-top:3px solid var(--green); background:radial-gradient(ellipse at 50% 0%,rgba(140,198,63,.06) 0%,transparent 60%); position:relative; overflow:hidden; }
+    .cta-inner::after { content:'BODEGA17'; font-family:var(--fd); font-size:14rem; color:rgba(140,198,63,.03); position:absolute; bottom:-40px; left:50%; transform:translateX(-50%); white-space:nowrap; pointer-events:none; }
+    .cta-eyebrow { display:block; font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--green); margin-bottom:16px; }
+    .cta-title { font-family:var(--fd); font-size:clamp(2.8rem,6vw,5.5rem); font-weight:400; line-height:.92; text-transform:uppercase; margin-bottom:20px; }
+    .cta-sub { font-size:.9rem; color:var(--gray); margin-bottom:40px; max-width:500px; margin-left:auto; margin-right:auto; }
+    .cta-buttons { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; position:relative; z-index:1; }
+
+    /* FOOTER MINI */
+    .footer-mini { background:var(--black2); padding:28px 0; border-top:3px solid var(--green); }
+    .footer-mini-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+    .footer-logo { font-family:var(--fd); font-size:1.6rem; letter-spacing:.06em; text-transform:uppercase; }
+    .footer-links { display:flex; gap:24px; }
+    .footer-links a { font-size:.78rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gray); transition:var(--tr); }
+    .footer-links a:hover { color:var(--green); }
+    .footer-copy { font-size:.76rem; color:var(--gray-dark); }
+
+    .wa-float { position:fixed; bottom:32px; right:32px; width:54px; height:54px; background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.7rem; box-shadow:0 4px 20px rgba(37,211,102,.45); z-index:999; animation:waPulse 2.4s ease-in-out infinite; transition:transform .2s ease; }
+    .wa-float:hover { transform:scale(1.1); }
+    @keyframes waPulse { 0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.45)} 50%{box-shadow:0 6px 30px rgba(37,211,102,.7)} }
+
+    .reveal { opacity:0; transform:translateY(36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .reveal-left { opacity:0; transform:translateX(-36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal-left.visible { opacity:1; transform:translateX(0); }
+    .reveal-right { opacity:0; transform:translateX(36px); transition:opacity .8s ease, transform .8s ease; }
+    .reveal-right.visible { opacity:1; transform:translateX(0); }
+
+    @media(max-width:960px) {
+        .tipos-grid { grid-template-columns:repeat(2,1fr); }
+        .cap-grid { grid-template-columns:1fr; gap:52px; }
+        .cap-data { display:none; }
+        .servicios-grid { grid-template-columns:1fr 1fr; }
+        .stats-row { grid-template-columns:repeat(2,1fr); }
+        .stat { border-right:none; border-bottom:1px solid rgba(9,9,9,.2); }
+    }
+    @media(max-width:768px) {
+        .tipos-grid { grid-template-columns:1fr; }
+        .servicios-grid { grid-template-columns:1fr; }
+        .hero-cta { flex-direction:column; align-items:flex-start; }
+        .cta-inner { padding:52px 24px; }
+        .footer-mini-inner { flex-direction:column; text-align:center; }
+    }
+    </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <div class="nav-wrapper">
+            <a href="index.html" class="logo">BODEGA<span class="highlight">17</span></a>
+            <a href="index.html" class="nav-back"><i class="fas fa-arrow-left"></i> Volver al inicio</a>
+            <a href="#contacto" class="btn-primary-nav">Solicitar propuesta</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-accent"></div>
+    <div class="hero-content">
+        <div class="container">
+            <nav class="hero-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Inicio</a><i class="fas fa-chevron-right"></i><span>Eventos Corporativos</span>
+            </nav>
+            <div class="hero-cat"><i class="fas fa-briefcase"></i> Eventos Corporativos</div>
+            <h1 class="hero-title">
+                Eventos que<br>
+                <em>impresionan</em>
+            </h1>
+            <p class="hero-desc">Lanzamientos, conferencias, team building y activaciones de marca en el venue más versátil e impactante de Bogotá.</p>
+            <div class="hero-cta">
+                <a href="#contacto" class="btn-primary"><span>Solicitar propuesta</span><i class="fas fa-briefcase"></i></a>
+                <a href="#tipos" class="btn-secondary">Tipos de evento <i class="fas fa-arrow-down"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="stats-bar">
+    <div class="stats-row">
+        <div class="stat"><div class="stat-n">300+</div><div class="stat-l">Eventos corporativos</div></div>
+        <div class="stat"><div class="stat-n">1500m²</div><div class="stat-l">De espacio flexible</div></div>
+        <div class="stat"><div class="stat-n">400</div><div class="stat-l">Personas capacidad</div></div>
+        <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">Disponibilidad</div></div>
+    </div>
+</div>
+
+<!-- TIPOS DE EVENTO -->
+<section class="tipos-section" id="tipos">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">¿Qué tipo de evento tienes?</span>
+            <h2 class="section-title">Soluciones para <span class="highlight">cada ocasión</span></h2>
+            <p class="section-subtitle">De la idea al evento en un solo lugar</p>
+        </div>
+        <div class="tipos-grid">
+            <div class="tipo-card reveal">
+                <div class="tipo-icon"><i class="fas fa-rocket"></i></div>
+                <h3>Lanzamientos</h3>
+                <p>Presenta tu producto o marca en un espacio que genera impacto desde el primer instante.</p>
+            </div>
+            <div class="tipo-card reveal">
+                <div class="tipo-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <h3>Conferencias</h3>
+                <p>Auditorio flexible para 50 a 400 personas con proyección, sonido y traducción simultánea.</p>
+            </div>
+            <div class="tipo-card reveal">
+                <div class="tipo-icon"><i class="fas fa-users-cog"></i></div>
+                <h3>Team Building</h3>
+                <p>Actividades y dinámicas en un entorno inspirador que rompe con la rutina de oficina.</p>
+            </div>
+            <div class="tipo-card reveal">
+                <div class="tipo-icon"><i class="fas fa-bullhorn"></i></div>
+                <h3>Activaciones</h3>
+                <p>Experiencias de marca memorables con producción completa e infraestructura profesional.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CAPACIDADES -->
+<section class="capacidades-section" id="capacidades">
+    <div class="container">
+        <div class="cap-grid">
+            <div class="cap-visual reveal-left">
+                <div class="cap-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=900&q=85"
+                         alt="Evento corporativo en Bodega 17 — configuración de auditorio">
+                </div>
+                <div class="cap-data">
+                    <strong>400</strong>
+                    <span>Personas<br>máximo</span>
+                </div>
+            </div>
+            <div class="cap-text reveal-right">
+                <span class="eyebrow">Capacidad y configuración</span>
+                <h2 class="section-title">Un espacio que <span class="highlight">se adapta</span> a ti</h2>
+                <p class="cap-lead">No tenemos una sola forma de disponer el espacio. Bodega 17 se transforma según las necesidades de tu evento.</p>
+                <p class="cap-body">Desde íntimas reuniones de directivos hasta grandes convenciones empresariales, nuestra disposición flexible garantiza que cada metro cuadrado trabaje para ti.</p>
+                <div class="configs-list">
+                    <div class="config-item">
+                        <div class="config-name"><i class="fas fa-th"></i> Auditorio tipo teatro</div>
+                        <span class="config-cap">400 pax</span>
+                    </div>
+                    <div class="config-item">
+                        <div class="config-name"><i class="fas fa-chair"></i> Banquete con mesas</div>
+                        <span class="config-cap">250 pax</span>
+                    </div>
+                    <div class="config-item">
+                        <div class="config-name"><i class="fas fa-cocktail"></i> Cóctel / networking</div>
+                        <span class="config-cap">400 pax</span>
+                    </div>
+                    <div class="config-item">
+                        <div class="config-name"><i class="fas fa-chalkboard"></i> Aula / taller</div>
+                        <span class="config-cap">120 pax</span>
+                    </div>
+                    <div class="config-item">
+                        <div class="config-name"><i class="fas fa-users"></i> Reunión ejecutiva</div>
+                        <span class="config-cap">40 pax</span>
+                    </div>
+                </div>
+                <a href="#contacto" class="btn-primary"><span>Ver disponibilidad</span><i class="fas fa-calendar-alt"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICIOS ADICIONALES -->
+<section class="servicios-section" id="servicios">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Todo bajo un mismo techo</span>
+            <h2 class="section-title">Servicios <span class="highlight">incluidos</span></h2>
+            <p class="section-subtitle">Para que solo pienses en tu evento</p>
+        </div>
+        <div class="servicios-grid">
+            <div class="servicio-item reveal"><i class="fas fa-video"></i><h3>Producción AV</h3><p>Pantallas LED, proyectores 4K, sistema de sonido y transmisión en vivo para tu evento.</p></div>
+            <div class="servicio-item reveal"><i class="fas fa-lightbulb"></i><h3>Iluminación</h3><p>Iluminación arquitectónica programable y sistema de efectos para crear el ambiente que necesitas.</p></div>
+            <div class="servicio-item reveal"><i class="fas fa-utensils"></i><h3>Catering aliado</h3><p>Proveedores certificados de coffee break, almuerzos ejecutivos y banquetes para todos los presupuestos.</p></div>
+            <div class="servicio-item reveal"><i class="fas fa-id-badge"></i><h3>Registro</h3><p>Sistema de check-in digital, impresión de credenciales y gestión de asistentes en sitio.</p></div>
+            <div class="servicio-item reveal"><i class="fas fa-car"></i><h3>Parqueadero VIP</h3><p>Acceso exclusivo y valets disponibles para ejecutivos y directivos asistentes al evento.</p></div>
+            <div class="servicio-item reveal"><i class="fas fa-headset"></i><h3>Soporte técnico</h3><p>Técnico especializado en sitio durante todo el evento para garantizar el funcionamiento perfecto.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- GALERÍA HORIZONTAL -->
+<section class="galeria-section">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="eyebrow">Eventos realizados</span>
+            <h2 class="section-title">Galería <span class="highlight">corporativa</span></h2>
+        </div>
+    </div>
+    <div class="galeria-track-wrap">
+        <div class="galeria-track">
+            <div class="galeria-item"><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=700&q=80" alt="Lanzamiento en Bodega 17" loading="lazy"></div>
+            <div class="galeria-item"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80" alt="Conferencia en Bodega 17" loading="lazy"></div>
+            <div class="galeria-item"><img src="https://images.unsplash.com/photo-1462826303086-329426d1aef5?w=700&q=80" alt="Team building Bodega 17" loading="lazy"></div>
+            <div class="galeria-item"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700&q=80" alt="Activación de marca Bodega 17" loading="lazy"></div>
+            <div class="galeria-item"><img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=700&q=80" alt="Evento corporativo Bodega 17" loading="lazy"></div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section" id="contacto">
+    <div class="container">
+        <div class="cta-inner reveal">
+            <span class="cta-eyebrow">Hablemos de negocios</span>
+            <h2 class="cta-title">Tu próximo evento<br><span class="highlight">aquí</span></h2>
+            <p class="cta-sub">Envíanos los detalles de tu evento y te entregamos una propuesta personalizada en 24 horas hábiles.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/573104889023?text=Hola%20Bodega%2017!%20Quiero%20cotizar%20un%20evento%20corporativo."
+                   target="_blank" rel="noopener" class="btn-primary">
+                    <span>WhatsApp directo</span><i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="index.html#contacto" class="btn-secondary">Formulario de contacto <i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer-mini">
+    <div class="container">
+        <div class="footer-mini-inner">
+            <a href="index.html" class="footer-logo">BODEGA<span class="highlight">17</span></a>
+            <nav class="footer-links">
+                <a href="bodas.html">Bodas</a>
+                <a href="audiovisual.html">Audiovisual</a>
+                <a href="sesiones.html">Sesiones</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+            <p class="footer-copy">&copy; 2026 Bodega 17 · Bogotá</p>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/573104889023" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', window.scrollY > 60); }, { passive: true });
+const heroBg = document.getElementById('heroBg');
+window.addEventListener('scroll', () => { if (heroBg) heroBg.style.transform = `translateY(${window.scrollY * 0.2}px)`; }, { passive: true });
+
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const siblings = Array.from(e.target.parentElement.querySelectorAll('.reveal, .reveal-left, .reveal-right'));
+        const idx = siblings.indexOf(e.target);
+        setTimeout(() => e.target.classList.add('visible'), idx * 90);
+        io.unobserve(e.target);
+    });
+}, { threshold: 0.1, rootMargin: '-30px 0px' });
+revealEls.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight) { el.classList.add('visible'); } else { io.observe(el); }
+});
+
+// Stats counter
+const stats = document.querySelectorAll('.stat-n');
+let done = false;
+const sio = new IntersectionObserver((entries) => {
+    if (done) return;
+    entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        done = true; sio.disconnect();
+        stats.forEach(el => {
+            const txt = el.textContent.trim();
+            const plus = txt.includes('+'); const m2 = txt.includes('m²');
+            if (txt.includes('/')) return;
+            const target = parseInt(txt.replace(/[^0-9]/g, ''));
+            if (!target) return;
+            let cur = 0; const step = target / 60;
+            const id = setInterval(() => {
+                cur += step; if (cur >= target) { cur = target; clearInterval(id); }
+                el.textContent = Math.ceil(cur) + (plus?'+':'') + (m2?'m²':'');
+            }, 28);
+        });
+    });
+}, { threshold: 0.5 });
+const sb = document.querySelector('.stats-bar'); if (sb) sio.observe(sb);
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (!target) return; e.preventDefault();
+        const offset = navbar.getBoundingClientRect().height + 8;
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.pageYOffset - offset, behavior: 'smooth' });
+    });
+});
+</script>
+</body>
+</html>
